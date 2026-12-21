@@ -1,0 +1,450 @@
+[
+  {
+    "id": "edge_01",
+    "category": "Kucuk Harf Isim",
+    "text": "müşteri ahmet kaya ile 0532 411 22 33 numarasından görüşüldü.",
+    "entities": [
+      {
+        "value": "ahmet kaya",
+        "label": "PERSON",
+        "start": 8,
+        "end": 18
+      },
+      {
+        "value": "0532 411 22 33",
+        "label": "PHONE",
+        "start": 23,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "id": "edge_02",
+    "category": "Kucuk Harf Isim",
+    "text": "lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.",
+    "entities": [
+      {
+        "value": "zeynep demir",
+        "label": "PERSON",
+        "start": 7,
+        "end": 19
+      },
+      {
+        "value": "zeynep.demir@sirket.com.tr",
+        "label": "EMAIL",
+        "start": 35,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "id": "edge_03",
+    "category": "Kucuk Harf Isim",
+    "text": "toplantıya murat çetin ve elif aksoy katılacak.",
+    "entities": [
+      {
+        "value": "murat çetin",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "elif aksoy",
+        "label": "PERSON",
+        "start": 26,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "id": "edge_04",
+    "category": "Kucuk Harf Isim",
+    "text": "kargo teslim alan kişi: burak şahin, tel: 05445556677",
+    "entities": [
+      {
+        "value": "burak şahin",
+        "label": "PERSON",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "value": "05445556677",
+        "label": "PHONE",
+        "start": 42,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "edge_05",
+    "category": "Aldatici Sayi",
+    "text": "Sipariş numaranız 98765432151 kargoya verildi. İletişim: destek@magaza.com",
+    "entities": [
+      {
+        "value": "destek@magaza.com",
+        "label": "EMAIL",
+        "start": 57,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "edge_06",
+    "category": "Aldatici Sayi",
+    "text": "Fatura takip kodu 81234567805 olan işlem Mehmet Öztürk tarafından onaylandı.",
+    "entities": [
+      {
+        "value": "Mehmet Öztürk",
+        "label": "PERSON",
+        "start": 41,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "edge_07",
+    "category": "Aldatici Sayi",
+    "text": "Barkod: 74185296351 | TC Kimlik: 23456789138 | Ad: Selin Arslan",
+    "entities": [
+      {
+        "value": "23456789138",
+        "label": "ID",
+        "start": 33,
+        "end": 44
+      },
+      {
+        "value": "Selin Arslan",
+        "label": "PERSON",
+        "start": 51,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "id": "edge_08",
+    "category": "Aldatici Sayi",
+    "text": "Depo stok seri numarası 65432198795 olarak güncellendi, herhangi bir müşteri verisi yoktur.",
+    "entities": []
+  },
+  {
+    "id": "edge_09",
+    "category": "Aldatici Sayi",
+    "text": "Başvuru referans no 51928374651 için Kemal Aydın (31415926562) arandı.",
+    "entities": [
+      {
+        "value": "Kemal Aydın",
+        "label": "PERSON",
+        "start": 37,
+        "end": 48
+      },
+      {
+        "value": "31415926562",
+        "label": "ID",
+        "start": 50,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "id": "edge_10",
+    "category": "Ek Almis Isim",
+    "text": "Ayşe Yılmaz'ın talebi üzerine ayse_yilmaz92@gmail.com adresi silindi.",
+    "entities": [
+      {
+        "value": "Ayşe Yılmaz",
+        "label": "PERSON",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "ayse_yilmaz92@gmail.com",
+        "label": "EMAIL",
+        "start": 30,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "edge_11",
+    "category": "Ek Almis Isim",
+    "text": "Belgeler Emre Kılıç'a teslim edildi; acil hat: +90 533 888 77 66.",
+    "entities": [
+      {
+        "value": "Emre Kılıç",
+        "label": "PERSON",
+        "start": 9,
+        "end": 19
+      },
+      {
+        "value": "+90 533 888 77 66",
+        "label": "PHONE",
+        "start": 47,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "id": "edge_12",
+    "category": "Ek Almis Isim",
+    "text": "Fatma Nur Koç'un 45678912316 numaralı kimlik fotokopisi arşivlendi.",
+    "entities": [
+      {
+        "value": "Fatma Nur Koç",
+        "label": "PERSON",
+        "start": 0,
+        "end": 13
+      },
+      {
+        "value": "45678912316",
+        "label": "ID",
+        "start": 17,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "id": "edge_13",
+    "category": "Ek Almis Isim",
+    "text": "Dosya sorumlusu Caner Özkan ile 0(505) 321-43-54 üzerinden irtibat kurun.",
+    "entities": [
+      {
+        "value": "Caner Özkan",
+        "label": "PERSON",
+        "start": 16,
+        "end": 27
+      },
+      {
+        "value": "0(505) 321-43-54",
+        "label": "PHONE",
+        "start": 32,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "id": "edge_14",
+    "category": "Farkli Telefon",
+    "text": "Çağrı merkezi kaydı: +905351234567 numaralı hattan Deniz Karaca ulaştı.",
+    "entities": [
+      {
+        "value": "+905351234567",
+        "label": "PHONE",
+        "start": 21,
+        "end": 34
+      },
+      {
+        "value": "Deniz Karaca",
+        "label": "PERSON",
+        "start": 51,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "id": "edge_15",
+    "category": "Farkli Telefon",
+    "text": "Sabit hat 0212.444.12.34 veya cep 0552-901-23-45 aranabilir.",
+    "entities": [
+      {
+        "value": "0212.444.12.34",
+        "label": "PHONE",
+        "start": 10,
+        "end": 24
+      },
+      {
+        "value": "0552-901-23-45",
+        "label": "PHONE",
+        "start": 34,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "id": "edge_16",
+    "category": "Farkli Telefon",
+    "text": "Yurtdışı irtibat: +49 151 2345 6789 - Hakan Polat.",
+    "entities": [
+      {
+        "value": "+49 151 2345 6789",
+        "label": "PHONE",
+        "start": 18,
+        "end": 35
+      },
+      {
+        "value": "Hakan Polat",
+        "label": "PERSON",
+        "start": 38,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "id": "edge_17",
+    "category": "Farkli Telefon",
+    "text": "Bitişik yazılmış numara: 05309876543, mail: hakan.polat@firma.org",
+    "entities": [
+      {
+        "value": "05309876543",
+        "label": "PHONE",
+        "start": 25,
+        "end": 36
+      },
+      {
+        "value": "hakan.polat@firma.org",
+        "label": "EMAIL",
+        "start": 44,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "id": "edge_18",
+    "category": "Kurum ve Sehir",
+    "text": "Ankara Üniversitesi Bilgisayar Mühendisliği bölümü toplantısı saat 14:00'te yapılacaktır.",
+    "entities": []
+  },
+  {
+    "id": "edge_19",
+    "category": "Kurum ve Sehir",
+    "text": "Türkiye İş Bankası İstanbul şubesinden Oğuzhan Yıldız adına dekont kesildi.",
+    "entities": [
+      {
+        "value": "Oğuzhan Yıldız",
+        "label": "PERSON",
+        "start": 39,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "edge_20",
+    "category": "Kurum ve Sehir",
+    "text": "Türk Hava Yolları uçuş bileti esra.dogan@kurum.gov.tr adresine gönderildi.",
+    "entities": [
+      {
+        "value": "esra.dogan@kurum.gov.tr",
+        "label": "EMAIL",
+        "start": 30,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "edge_21",
+    "category": "Kurum ve Sehir",
+    "text": "Afyonkarahisar Belediyesi ihale evraklarında kişisel veri bulunmamaktadır.",
+    "entities": []
+  },
+  {
+    "id": "edge_22",
+    "category": "Coklu Veri",
+    "text": "İmza: Prof. Dr. İsmail Korkmaz | TC: 19283746550 | Tel: +90 532 100 20 30 | Mail: ikorkmaz@uni.edu.tr",
+    "entities": [
+      {
+        "value": "Prof. Dr. İsmail Korkmaz",
+        "label": "PERSON",
+        "start": 6,
+        "end": 30
+      },
+      {
+        "value": "19283746550",
+        "label": "ID",
+        "start": 37,
+        "end": 48
+      },
+      {
+        "value": "+90 532 100 20 30",
+        "label": "PHONE",
+        "start": 56,
+        "end": 73
+      },
+      {
+        "value": "ikorkmaz@uni.edu.tr",
+        "label": "EMAIL",
+        "start": 82,
+        "end": 101
+      }
+    ]
+  },
+  {
+    "id": "edge_23",
+    "category": "Coklu Veri",
+    "text": "Kefil Gökhan Şimşek (56473829150) ve borçlu Merve Bulut (0541 222 33 44) sözleşmeyi onayladı.",
+    "entities": [
+      {
+        "value": "Gökhan Şimşek",
+        "label": "PERSON",
+        "start": 6,
+        "end": 19
+      },
+      {
+        "value": "56473829150",
+        "label": "ID",
+        "start": 21,
+        "end": 32
+      },
+      {
+        "value": "Merve Bulut",
+        "label": "PERSON",
+        "start": 44,
+        "end": 55
+      },
+      {
+        "value": "0541 222 33 44",
+        "label": "PHONE",
+        "start": 57,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "id": "edge_24",
+    "category": "Coklu Veri",
+    "text": "Hasta Yusuf Tekin (TC:67584930260) sonuçlarını yusuf.tekin@hotmail.com üzerinden talep etti.",
+    "entities": [
+      {
+        "value": "Yusuf Tekin",
+        "label": "PERSON",
+        "start": 6,
+        "end": 17
+      },
+      {
+        "value": "67584930260",
+        "label": "ID",
+        "start": 22,
+        "end": 33
+      },
+      {
+        "value": "yusuf.tekin@hotmail.com",
+        "label": "EMAIL",
+        "start": 47,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "id": "edge_25",
+    "category": "Coklu Veri",
+    "text": "İnsan Kaynakları: Seda Acar, tel 0554 765 43 21, referans kodu 90817263591, e-posta ik@teknoloji.com.tr.",
+    "entities": [
+      {
+        "value": "Seda Acar",
+        "label": "PERSON",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "value": "0554 765 43 21",
+        "label": "PHONE",
+        "start": 33,
+        "end": 47
+      },
+      {
+        "value": "ik@teknoloji.com.tr",
+        "label": "EMAIL",
+        "start": 84,
+        "end": 103
+      }
+    ]
+  }
+]

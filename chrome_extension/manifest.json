@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "KVKK Kalkanı — AI Gizlilik Vekili",
+  "version": "1.0.0",
+  "description": "ChatGPT, Gemini, Claude ve web formlarına yazmadan önce kişisel verilerinizi yerel KVKK Kalkanı API üzerinden maskeler ve yanıtları geri çözer.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "KVKK Kalkanı — AI Gizlilik Vekili",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://gemini.google.com/*",
+        "https://claude.ai/*",
+        "https://copilot.microsoft.com/*",
+        "https://poe.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

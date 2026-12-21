@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "en_1",
+    "text": "Dear Omer, as per our records, your license 78B5R2MVFAHJ48500 is still registered in our records for access to the educational tools. Please feedback on it's operability.",
+    "entities": [
+      {
+        "value": "Omer",
+        "label": "PERSON",
+        "start": 5,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "id": "en_2",
+    "text": "Kattie could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?",
+    "entities": [
+      {
+        "value": "Kattie",
+        "label": "PERSON",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "en_3",
+    "text": "Carleton, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.",
+    "entities": [
+      {
+        "value": "Carleton",
+        "label": "PERSON",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "en_4",
+    "text": "1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our account number 63652332 for all financial exchanges. For personal discussions, ensure privacy with PIN - 8824 and EYECOLOR - Eye color: Brown.",
+    "entities": [
+      {
+        "value": "Emilie_Beatty53@hotmail.com",
+        "label": "EMAIL",
+        "start": 117,
+        "end": 144
+      }
+    ]
+  },
+  {
+    "id": "en_5",
+    "text": "I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.",
+    "entities": [
+      {
+        "value": "Garrick",
+        "label": "PERSON",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "value": "Murray",
+        "label": "PERSON",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "value": "Leuschke",
+        "label": "PERSON",
+        "start": 70,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "id": "en_6",
+    "text": "\"Dear Carmen, As our National Brand Architect, we need you to conduct an internal audit of our Usability operations, specifically focused on our compliance with Administrative Law. Please use the data from the 109.4.61.213 and 4d36:f8ad:4ebd:1bff:c5eb:62aa:b4d7:dddf IP addresses in the investigation.\"",
+    "entities": [
+      {
+        "value": "Carmen",
+        "label": "PERSON",
+        "start": 6,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "id": "en_7",
+    "text": "Cardiac consult reminder for Stephen on 10/03/1976 at 4:40 AM. Commute to our clinic at S Broadway 61915, Port Diegostead near [-56.5612,-68.9245].",
+    "entities": [
+      {
+        "value": "Stephen",
+        "label": "PERSON",
+        "start": 29,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "id": "en_8",
+    "text": "Ms.North, our office in Essex confirmed your visit with health psychologist at 10:02 AM. Your file with ID 04-558619-832604-8 is updated.",
+    "entities": [
+      {
+        "value": "North",
+        "label": "PERSON",
+        "start": 3,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "en_9",
+    "text": "Miss Emory, we have forwarded your credentials to the Orthopedics division. They are expecting your arrival tomorrow.",
+    "entities": [
+      {
+        "value": "Emory",
+        "label": "PERSON",
+        "start": 5,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_10",
+    "text": "Appointment reminder for Rebeca on 16/11/1983, paid via mastercard number ending in 5982215161172252.",
+    "entities": [
+      {
+        "value": "Rebeca",
+        "label": "PERSON",
+        "start": 25,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "id": "en_11",
+    "text": "Dr. Feeney, we'd like to share a study on Barnstable Town's education trends. It'll be an interesting reference point. I'll email it, Jana_Collier@hotmail.com, with intriguing insights along with the data.",
+    "entities": [
+      {
+        "value": "Feeney",
+        "label": "PERSON",
+        "start": 4,
+        "end": 10
+      },
+      {
+        "value": "Jana_Collier@hotmail.com",
+        "label": "EMAIL",
+        "start": 134,
+        "end": 158
+      }
+    ]
+  },
+  {
+    "id": "en_12",
+    "text": "For immediate attention: Patient Johnson, Cassie August is recommended to undergo a change in her psychopharmacological regimen.",
+    "entities": [
+      {
+        "value": "Johnson",
+        "label": "PERSON",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "value": "Cassie",
+        "label": "PERSON",
+        "start": 42,
+        "end": 48
+      },
+      {
+        "value": "August",
+        "label": "PERSON",
+        "start": 49,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "id": "en_13",
+    "text": "Connect with Harvey to discuss ways how policy reform can revolutionize education in Uri.",
+    "entities": [
+      {
+        "value": "Harvey",
+        "label": "PERSON",
+        "start": 13,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "id": "en_14",
+    "text": "Hello Mr.Kerluke, We received your last payment, we noticed that the last four digits of your card are 0760991685235721 on our end. Please contact our office if this information is incorrect.",
+    "entities": [
+      {
+        "value": "Kerluke",
+        "label": "PERSON",
+        "start": 9,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "en_15",
+    "text": "Dear Branson, we've a potential security issue. Ensure users' sensitive details including 34EUu2QzxVkmBLo4anvhitwWwV1ux6vDW and 3CkiYCgdy1gmYJPwHjU2xjuLNtM7T are encrypted and kept safe.",
+    "entities": [
+      {
+        "value": "Branson",
+        "label": "PERSON",
+        "start": 5,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "id": "en_16",
+    "text": "As Nurses, we often work the Southwest wing in shifts. Next week, I'll be on the Day shift, my extension is +004-57 515 8727.",
+    "entities": [
+      {
+        "value": "+004-57 515 8727",
+        "label": "PHONE",
+        "start": 108,
+        "end": 124
+      }
+    ]
+  },
+  {
+    "id": "en_17",
+    "text": "Jewel, our investigation revealed a breach of laws related to your data. Particularly, your 37-505230-892683-9 and 08:7a:81:2f:48:fd.",
+    "entities": [
+      {
+        "value": "Jewel",
+        "label": "PERSON",
+        "start": 0,
+        "end": 5
+      }
+    ]
+  },
+  {
+    "id": "en_18",
+    "text": "Our marketing strategy focuses on Cisgenders in Baden-Württemberg with IPs in the range of 192.234.138.111 and 41bd:5dec:8ee3:c6c0:026a:fa3f:8b18:febc. For further details, touch base at Opal_OConner@hotmail.com.",
+    "entities": [
+      {
+        "value": "Opal_OConner@hotmail.com",
+        "label": "EMAIL",
+        "start": 187,
+        "end": 211
+      }
+    ]
+  },
+  {
+    "id": "en_19",
+    "text": "I need the latest update on assessment results. Please send the files to Valentine4@gmail.com. For your extra time, we'll offer you Kip 100,000 but please provide your лв account details.",
+    "entities": [
+      {
+        "value": "Valentine4@gmail.com",
+        "label": "EMAIL",
+        "start": 73,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "id": "en_20",
+    "text": "Calling for your Investment Account (number 48308813) statements as per recent tax law changes. These are essential for your next tax return. Also confirm transactions in kr998k. Call +390 599-968-1230 for queries.",
+    "entities": [
+      {
+        "value": "+390 599-968-1230",
+        "label": "PHONE",
+        "start": 184,
+        "end": 201
+      }
+    ]
+  },
+  {
+    "id": "en_21",
+    "text": "Stevie, our credit card payment system has been updated. Please use card issued by visa for all future payments.",
+    "entities": [
+      {
+        "value": "Stevie",
+        "label": "PERSON",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "en_22",
+    "text": "Hi Hosea, can you confirm your SSN 479-13-8850 and DOB 11/43 for the ICU record? We have a slot in the Southwest wing. And if there's any changes in your personal info, REPORT IMMEDIATELY IN THE SYSTEM.",
+    "entities": [
+      {
+        "value": "Hosea",
+        "label": "PERSON",
+        "start": 3,
+        "end": 8
+      },
+      {
+        "value": "479-13-8850",
+        "label": "ID",
+        "start": 35,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "id": "en_23",
+    "text": "\"Nels, the code you submitted for the networking assignment shows similarities with Abby's code, notably the part dealing with MAC db:c0:c1:05:bf:5d. Please clarify.\"",
+    "entities": [
+      {
+        "value": "Nels",
+        "label": "PERSON",
+        "start": 1,
+        "end": 5
+      },
+      {
+        "value": "Abby",
+        "label": "PERSON",
+        "start": 84,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "id": "en_24",
+    "text": "Dear Roma_Altenwerth, your credit card ending in 7906933320437749 will be charged for amount 666,673.23₩ for the course fee. For any disputes, reach us on +535-777.204.9743.",
+    "entities": [
+      {
+        "value": "+535-777.204.9743",
+        "label": "PHONE",
+        "start": 155,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "id": "en_25",
+    "text": "Dear Rocky, the results prove the efficacy of alternative medicine on people your age (40). For details, connect to Isobel_Aufderhar@gmail.com.",
+    "entities": [
+      {
+        "value": "Rocky",
+        "label": "PERSON",
+        "start": 5,
+        "end": 10
+      },
+      {
+        "value": "Isobel_Aufderhar@gmail.com",
+        "label": "EMAIL",
+        "start": 116,
+        "end": 142
+      }
+    ]
+  },
+  {
+    "id": "en_26",
+    "text": "Dakota, congratulations on getting elected as our class president. Can you prepare a presentation on Time Management and present it at our upcoming meet at the 66952?",
+    "entities": [
+      {
+        "value": "Dakota",
+        "label": "PERSON",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "en_27",
+    "text": "Hey Alberta, we’ve received your application for educational funding. Your fund application process is underway and you shall receive $0.4m once the process is completed.",
+    "entities": [
+      {
+        "value": "Alberta",
+        "label": "PERSON",
+        "start": 4,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "id": "en_28",
+    "text": "Hey Mary, welcome aboard. We'll refund your travel. Please provide your card number ending in 8213589685195097. Also, ensure wiring through MXN.",
+    "entities": [
+      {
+        "value": "Mary",
+        "label": "PERSON",
+        "start": 4,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "en_29",
+    "text": "Despite several warnings, Selena.Swift continues to disrupt classes. I'd like to set a meeting with his parents Dr. Gulgowski to discuss the matter. Please reach them at +23-49 744 0085 and arrange a suitable time.",
+    "entities": [
+      {
+        "value": "Gulgowski",
+        "label": "PERSON",
+        "start": 116,
+        "end": 125
+      },
+      {
+        "value": "+23-49 744 0085",
+        "label": "PHONE",
+        "start": 170,
+        "end": 185
+      }
+    ]
+  },
+  {
+    "id": "en_30",
+    "text": "Ms. Lelah Ward, accused of hacking, had been tracked via IP address of 193.41.39.79. The system was breached using the user agent identified as Opera/10.56 (X11; Linux i686; U; FA Presto/2.9.175 Version/11.00).",
+    "entities": [
+      {
+        "value": "Lelah",
+        "label": "PERSON",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "value": "Ward",
+        "label": "PERSON",
+        "start": 10,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "id": "en_31",
+    "text": "Connor, we connected you with auto diagnostic services for the VIN WWNTE2JH4XWA82966 as per your request.",
+    "entities": [
+      {
+        "value": "Connor",
+        "label": "PERSON",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "en_32",
+    "text": "Mr. Bogan, thank you for your wonderful session on teaching methodologies. We have scheduled a similar session next week on 01/11/1974 at 12:54 PM. I will share the zoom link shortly.",
+    "entities": [
+      {
+        "value": "Bogan",
+        "label": "PERSON",
+        "start": 4,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "id": "en_33",
+    "text": "Lincoln, We need the edtech survey results by 1/20.",
+    "entities": [
+      {
+        "value": "Lincoln",
+        "label": "PERSON",
+        "start": 0,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "id": "en_34",
+    "text": "Hello Coy, You're accepted to our program! The program fee is $U0.2m. Payment can be made to our Litecoin Address: LPYNSnbUXUxn2N3uCKTvrfYRFMadFuiQB. Accommodation has been arranged at 78244 N 5th Street. Thank you!",
+    "entities": [
+      {
+        "value": "Coy",
+        "label": "PERSON",
+        "start": 6,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "id": "en_35",
+    "text": "Attention Ocie Hettinger, a cognitive therapy session has been scheduled on 2/05 at 12:21pm with our Orchestrator at 19381 Albany Road. This will cost you $ 297024.50. You can reach out to us at Augustus.OKon@yahoo.com or call us at +496-50 420 1604 for any queries.",
+    "entities": [
+      {
+        "value": "Ocie",
+        "label": "PERSON",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "value": "Hettinger",
+        "label": "PERSON",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "value": "Augustus.OKon@yahoo.com",
+        "label": "EMAIL",
+        "start": 195,
+        "end": 218
+      },
+      {
+        "value": "+496-50 420 1604",
+        "label": "PHONE",
+        "start": 233,
+        "end": 249
+      }
+    ]
+  },
+  {
+    "id": "en_36",
+    "text": "Welcome Seamus, your article on global health is much appreciated. Please confirm it was sent from 151.89.104.163.",
+    "entities": [
+      {
+        "value": "Seamus",
+        "label": "PERSON",
+        "start": 8,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "id": "en_37",
+    "text": "Dear Bette, we've noticed low engagement from your IP address 39de:ae2f:8ccf:d733:d79c:bc3c:a731:f26a. If you're facing network issues, please report them at the earliest.",
+    "entities": [
+      {
+        "value": "Bette",
+        "label": "PERSON",
+        "start": 5,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_38",
+    "text": "Requested Garett to lead advanced diagnostic tool development. Requires secure connection to devices, please confirm MAC address 62:d3:0a:3a:0d:1b and provide associated PIN 1644.",
+    "entities": [
+      {
+        "value": "Garett",
+        "label": "PERSON",
+        "start": 10,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "en_39",
+    "text": "Hello Shiloh, could you kindly facilitate the setup of an online counseling session for our employees? The access should be via IP address 74.60.249.115 or ec21:77fc:30ff:af61:8cfa:42ac:6f2b:be24. For authorization, we can use the IMEI numbers of our corporate phones, mine being 05-642299-316332-7. Internet connectivity will be via MAC address 2c:2c:6d:f4:ea:88.",
+    "entities": [
+      {
+        "value": "Shiloh",
+        "label": "PERSON",
+        "start": 6,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "id": "en_40",
+    "text": "Billing details for Dejuan Mertz from Herminiastead need an update. The changed account number is 08735629. Please handle with discretion.",
+    "entities": [
+      {
+        "value": "Dejuan",
+        "label": "PERSON",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "value": "Mertz",
+        "label": "PERSON",
+        "start": 27,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "id": "en_41",
+    "text": "Update for Transgender person patients! All patient records are securely stored and shared securely when the need arises. Please supply your SSN 153-10-3105 to gain access to your records.",
+    "entities": [
+      {
+        "value": "153-10-3105",
+        "label": "ID",
+        "start": 145,
+        "end": 156
+      }
+    ]
+  },
+  {
+    "id": "en_42",
+    "text": "This is to inform you Miss Kavon, your request for the Educational Funding has been approved for the amount €644,989.34 for the account 66993907. In case of any queries, reach us at Andreane_Mraz50@gmail.com.",
+    "entities": [
+      {
+        "value": "Kavon",
+        "label": "PERSON",
+        "start": 27,
+        "end": 32
+      },
+      {
+        "value": "Andreane_Mraz50@gmail.com",
+        "label": "EMAIL",
+        "start": 182,
+        "end": 207
+      }
+    ]
+  },
+  {
+    "id": "en_43",
+    "text": "Join the seminar with Dashawn, a renowned leadership coach, on 1902-08-21T22:37:28.285Z. For security, use 3159 to access the room.",
+    "entities": [
+      {
+        "value": "Dashawn",
+        "label": "PERSON",
+        "start": 22,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "id": "en_44",
+    "text": "Your subscription will expire soon Karolann. Do consider renewing using your 0x8f3eadd0986eb9f876bdc5f3ecb9aecdfdb9ce62. Stay healthy!",
+    "entities": [
+      {
+        "value": "Karolann",
+        "label": "PERSON",
+        "start": 35,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "id": "en_45",
+    "text": "Hey Gordon, could you please go through the latest health dossier with 65696-5600? We are trying to see if the nearby GP in [-71.0685,-160.906] would be accessible for the chronic disease management patients.",
+    "entities": [
+      {
+        "value": "Gordon",
+        "label": "PERSON",
+        "start": 4,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_46",
+    "text": "Hello Daron, we've received your payment for internship materials from your visa credit card 5092422215304801. Be ready to start next week.",
+    "entities": [
+      {
+        "value": "Daron",
+        "label": "PERSON",
+        "start": 6,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "id": "en_47",
+    "text": "\"A research paper on the effectiveness of our treatment methods in Gwynedd County is needed. Please submit the final draft by 26/10/1908 to Demarcus.Zboncak91@yahoo.com.\"",
+    "entities": [
+      {
+        "value": "Demarcus.Zboncak91@yahoo.com",
+        "label": "EMAIL",
+        "start": 140,
+        "end": 168
+      }
+    ]
+  },
+  {
+    "id": "en_48",
+    "text": "Welcome Aidan, our 'Cryptocurrency 101' course uses real digital currency addresses such as 37qfqkykZPVGZmcBzFA9xCQVLJXHNS for better understanding.",
+    "entities": [
+      {
+        "value": "Aidan",
+        "label": "PERSON",
+        "start": 8,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "id": "en_49",
+    "text": "Ethics case 101: The unauthorized disclosure of an 87 years old Trans female's 280-41-6336, 14/01/1905 data. Expect a detailed analysis on this in the next meeting.",
+    "entities": [
+      {
+        "value": "280-41-6336",
+        "label": "ID",
+        "start": 79,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "id": "en_50",
+    "text": "A device with MAC address 2d:aa:99:e7:1b:ac was used to access Oncology department patient portal for Graham.",
+    "entities": [
+      {
+        "value": "Graham",
+        "label": "PERSON",
+        "start": 102,
+        "end": 108
+      }
+    ]
+  },
+  {
+    "id": "en_51",
+    "text": "Dear Itzel, we need your residential details including 4546, Monique Circle, Suite 989, and 72206 to process your application for the student exchange program.",
+    "entities": [
+      {
+        "value": "Itzel",
+        "label": "PERSON",
+        "start": 5,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_52",
+    "text": "Hello Dr. Conroy. The fee for your therapies is ₡0.00b due on 17/09/1983. This will be charged to your Personal Loan Account.",
+    "entities": [
+      {
+        "value": "Conroy",
+        "label": "PERSON",
+        "start": 10,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "id": "en_53",
+    "text": "Dear Ebba, We appreciate your interest in our distance learning program. A link to the trial course will be sent to Kristina35@yahoo.com.",
+    "entities": [
+      {
+        "value": "Ebba",
+        "label": "PERSON",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "value": "Kristina35@yahoo.com",
+        "label": "EMAIL",
+        "start": 116,
+        "end": 136
+      }
+    ]
+  },
+  {
+    "id": "en_54",
+    "text": "Dear Junior, we are writing to confirm your surgery appointment on April 7, 1962. Your surgeon will be Mr. Ellis Thompson. You have been booked into suite Suite 628 at our specialist medical facility.",
+    "entities": [
+      {
+        "value": "Junior",
+        "label": "PERSON",
+        "start": 5,
+        "end": 11
+      },
+      {
+        "value": "Ellis",
+        "label": "PERSON",
+        "start": 107,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "id": "en_55",
+    "text": "Concerns about traveling to the game? Ask Kai about bus PM83XQD.",
+    "entities": [
+      {
+        "value": "Kai",
+        "label": "PERSON",
+        "start": 42,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "id": "en_56",
+    "text": "Nurse Gray from suite Apt. 279 is handling the case. Her direct phone number is +234 693-143.6710, you may consult her for further details.",
+    "entities": [
+      {
+        "value": "Gray",
+        "label": "PERSON",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "value": "+234 693-143.6710",
+        "label": "PHONE",
+        "start": 80,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "id": "en_57",
+    "text": "Monte, this is to inform you about a real estate transaction involving a property at Kuhlman Run 755. We would appreciate your expertise in reviewing the transaction documents.",
+    "entities": [
+      {
+        "value": "Monte",
+        "label": "PERSON",
+        "start": 0,
+        "end": 5
+      }
+    ]
+  },
+  {
+    "id": "en_58",
+    "text": "Hi, Music Club invites Ashly and friends to the music night. Email at Emmy.Kerluke@gmail.com for tickets and further info.",
+    "entities": [
+      {
+        "value": "Ashly",
+        "label": "PERSON",
+        "start": 23,
+        "end": 28
+      },
+      {
+        "value": "Emmy.Kerluke@gmail.com",
+        "label": "EMAIL",
+        "start": 70,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "id": "en_59",
+    "text": "Keen on addressing the well-being stigma in our school, Eveline. Can Daija from McGlynn and Sons give a speech? 0984477344415390 will cover the expenses.",
+    "entities": [
+      {
+        "value": "Eveline",
+        "label": "PERSON",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "value": "Daija",
+        "label": "PERSON",
+        "start": 69,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "en_60",
+    "text": "Congratulations Mr. Alice, you've been selected for a course on Positive Psychology in Creative. The course starts from 26/11/1928. Confirm registration to email Alex77@gmail.com.",
+    "entities": [
+      {
+        "value": "Alice",
+        "label": "PERSON",
+        "start": 20,
+        "end": 25
+      },
+      {
+        "value": "Alex77@gmail.com",
+        "label": "EMAIL",
+        "start": 162,
+        "end": 178
+      }
+    ]
+  },
+  {
+    "id": "en_61",
+    "text": "Dear Mrs., we are visiting franchised units in Leicestershire at 12 for routine checks. For queries, reach us at https://repentant-dancer.org/ or (98) 7561.5671.",
+    "entities": [
+      {
+        "value": "(98) 7561.5671",
+        "label": "PHONE",
+        "start": 146,
+        "end": 160
+      }
+    ]
+  },
+  {
+    "id": "en_62",
+    "text": "Hey Ryan, can you please organize a seminar for our class on the topic of 'Nature vs Nurture' debate in Developmental Psychology? The session should start at 05:18.",
+    "entities": [
+      {
+        "value": "Ryan",
+        "label": "PERSON",
+        "start": 4,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "en_63",
+    "text": "For patient 75674966890, capability to pay via Bitcoin is activated at 3fH4cn6vvJ2DN9F66r2LjJLjLeCwXnFv3.",
+    "entities": [
+      {
+        "value": "75674966890",
+        "label": "ID",
+        "start": 12,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "id": "en_64",
+    "text": "Contact our corporate operations assistant Ms. Elliott Gottlieb at Tito82@hotmail.com.",
+    "entities": [
+      {
+        "value": "Elliott",
+        "label": "PERSON",
+        "start": 47,
+        "end": 54
+      },
+      {
+        "value": "Gottlieb",
+        "label": "PERSON",
+        "start": 55,
+        "end": 63
+      },
+      {
+        "value": "Tito82@hotmail.com",
+        "label": "EMAIL",
+        "start": 67,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "id": "en_65",
+    "text": "We noticed a request to access your therapy data via IP 8dba:aad7:cacd:ea9d:dc7b:c157:6e20:1e2e. Just wanted to confirm if this was you Emelie.",
+    "entities": [
+      {
+        "value": "Emelie",
+        "label": "PERSON",
+        "start": 136,
+        "end": 142
+      }
+    ]
+  },
+  {
+    "id": "en_66",
+    "text": "Hi Katlynn, there's a Holistic Education webinar at Miller - Purdy that might interest you. Attached is the online link: https://firm-toenail.info. Please join us.",
+    "entities": [
+      {
+        "value": "Katlynn",
+        "label": "PERSON",
+        "start": 3,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_67",
+    "text": "For online safety, never share sensitive details like your Date of Birth 1956-06-24T19:12:37.694Z, Social Security Number 821-66-3073, and home address 8550, Apt. 881, 28802.",
+    "entities": [
+      {
+        "value": "821-66-3073",
+        "label": "ID",
+        "start": 122,
+        "end": 133
+      }
+    ]
+  },
+  {
+    "id": "en_68",
+    "text": "I am named Kianna London Barrows and I am Female. I was born on August 25, 1918 and am seeking therapy. You can contact me at Jordon22@gmail.com.",
+    "entities": [
+      {
+        "value": "Kianna",
+        "label": "PERSON",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "value": "London",
+        "label": "PERSON",
+        "start": 18,
+        "end": 24
+      },
+      {
+        "value": "Barrows",
+        "label": "PERSON",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "value": "Jordon22@gmail.com",
+        "label": "EMAIL",
+        "start": 126,
+        "end": 144
+      }
+    ]
+  },
+  {
+    "id": "en_69",
+    "text": "Dillan, we found an invoice from 102.81.6.124 account. It's to be paid in Moldovan Leu. Please add it to the logs.",
+    "entities": [
+      {
+        "value": "Dillan",
+        "label": "PERSON",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "en_70",
+    "text": "Hello Ms. Austin Schuppe, we would like to expand our reach into new markets where the Zimbabwe Dollar is the dominant currency. Please provide an analysis of purchasing habits, consumer perceptions, and competitor activity in these areas.",
+    "entities": [
+      {
+        "value": "Austin",
+        "label": "PERSON",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "value": "Schuppe",
+        "label": "PERSON",
+        "start": 17,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "id": "en_71",
+    "text": "Track your vaccine package with YA01WTR. All costs are covered by TR774005662186740022059097. Contact (95)-5544-2455 for any more details.",
+    "entities": [
+      {
+        "value": "(95)-5544-2455",
+        "label": "PHONE",
+        "start": 102,
+        "end": 116
+      }
+    ]
+  },
+  {
+    "id": "en_72",
+    "text": "Dear Scarlett, your payment with IBAN NO3041901004431 didn't go through. Please make sure you've entered correct details in the payment gateway and retry.",
+    "entities": [
+      {
+        "value": "Scarlett",
+        "label": "PERSON",
+        "start": 5,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "id": "en_73",
+    "text": "\"There's an official lunch regarding case progress scheduled for 20/02/1962. We hope you can join us. Is the email Justina28@gmail.com correct to send you a reminder?\"",
+    "entities": [
+      {
+        "value": "Justina28@gmail.com",
+        "label": "EMAIL",
+        "start": 115,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "id": "en_74",
+    "text": "Dolores needs to be assessed for possible mental health disorders. He has complained about increased stress levels at his Assistant job.",
+    "entities": [
+      {
+        "value": "Dolores",
+        "label": "PERSON",
+        "start": 0,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "id": "en_75",
+    "text": "Hi Anderson, I hope this message finds you as you continue your work on Social Emotional Learning. Please share the updated SEL curriculum with me via email. You may call my number +59 822-642 9437 if you need further clarification.",
+    "entities": [
+      {
+        "value": "Anderson",
+        "label": "PERSON",
+        "start": 3,
+        "end": 11
+      },
+      {
+        "value": "+59 822-642 9437",
+        "label": "PHONE",
+        "start": 181,
+        "end": 197
+      }
+    ]
+  },
+  {
+    "id": "en_76",
+    "text": "Dear Edyth, We are grateful that you chose us for your therapy and we would need you to settle your previous bill of 582k Dominican Peso. You can wire the funds to our bank account 25038585 via CH1090853PZ83938Q3D46 or alternatively, you can use card number 2176818996674809 issued by american_express with the security code being 383. Please note, payment should be made by 30/05/1954.",
+    "entities": [
+      {
+        "value": "Edyth",
+        "label": "PERSON",
+        "start": 5,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_77",
+    "text": "Anne, we take pride in offering a clinically-proven addiction treatment program at our center in Brittany, that will cater to your individual needs. Please, confirm your private email Leland45@gmail.com, and contact me at 0371-52754478 for further scheduling.",
+    "entities": [
+      {
+        "value": "Anne",
+        "label": "PERSON",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "value": "Leland45@gmail.com",
+        "label": "EMAIL",
+        "start": 184,
+        "end": 202
+      },
+      {
+        "value": "0371-52754478",
+        "label": "PHONE",
+        "start": 222,
+        "end": 235
+      }
+    ]
+  },
+  {
+    "id": "en_78",
+    "text": "Hi Barney, wanted to touch base regarding your recent transaction for mental health services. There seems to be a problem with the Bitcoin Address 38S3y4KK3wiuLoA67tuStgMyWrufmM. Could you double-check and resend it?",
+    "entities": [
+      {
+        "value": "Barney",
+        "label": "PERSON",
+        "start": 3,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "id": "en_79",
+    "text": "Just a quick tip, Natasha. Find a quiet place to study without distractions. It could be the library, the park near [7.3112,40.6259], or even your room. Just make sure to make it consistent.",
+    "entities": [
+      {
+        "value": "Natasha",
+        "label": "PERSON",
+        "start": 18,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "id": "en_80",
+    "text": "NEXT APPOINTMENT: Manuel, therapy. A small fee of ₨70 required. We accept bitcoin, address for payment is 3kjnqVdxGYwjpSBj4y1frFgh1A4Bb6gQxjMMEE.",
+    "entities": [
+      {
+        "value": "Manuel",
+        "label": "PERSON",
+        "start": 18,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "id": "en_81",
+    "text": "Hello Parents, our next field trip is organized to Turcotte Mission Park. Permission forms can be found on the school website. Please fill out and return by next Monday. If any queries, reach us at +378-71-335 1763.",
+    "entities": [
+      {
+        "value": "+378-71-335 1763",
+        "label": "PHONE",
+        "start": 198,
+        "end": 214
+      }
+    ]
+  },
+  {
+    "id": "en_82",
+    "text": "Patient Thea Fritsch, Female of age 87 years underwent a successful knee replacement surgery on 1964-05-17T15:44:50.834Z. Detailed report sent to Loy_Wolff31@yahoo.com. Follow up scheduled after two weeks.",
+    "entities": [
+      {
+        "value": "Thea",
+        "label": "PERSON",
+        "start": 8,
+        "end": 12
+      },
+      {
+        "value": "Fritsch",
+        "label": "PERSON",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "value": "Loy_Wolff31@yahoo.com",
+        "label": "EMAIL",
+        "start": 146,
+        "end": 167
+      }
+    ]
+  },
+  {
+    "id": "en_83",
+    "text": "Jamey, please check your company email Madonna83@yahoo.com regularly for updates and news from the Metrics team. Your new journey with us begins today!",
+    "entities": [
+      {
+        "value": "Jamey",
+        "label": "PERSON",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "value": "Madonna83@yahoo.com",
+        "label": "EMAIL",
+        "start": 39,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "id": "en_84",
+    "text": "Columbus came in today. Still experiencing knee pain during squats. As a Forward Optimization Liaison, prolonged sitting positions don't help either. I've recommended a few stretches and 29/06/1973's for her next follow-up.",
+    "entities": [
+      {
+        "value": "Columbus",
+        "label": "PERSON",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "id": "en_85",
+    "text": "As a Planner in child psychology, Marquis Parker Orn, can you provide an analysis of the most effective therapeutic approaches? This should be sent to Aliza.Nolan@yahoo.com at 20.",
+    "entities": [
+      {
+        "value": "Marquis",
+        "label": "PERSON",
+        "start": 34,
+        "end": 41
+      },
+      {
+        "value": "Parker",
+        "label": "PERSON",
+        "start": 42,
+        "end": 48
+      },
+      {
+        "value": "Orn",
+        "label": "PERSON",
+        "start": 49,
+        "end": 52
+      },
+      {
+        "value": "Aliza.Nolan@yahoo.com",
+        "label": "EMAIL",
+        "start": 151,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "id": "en_86",
+    "text": "Miss Anderson's personal email address required for contact regarding the upcoming week's schedule changes.",
+    "entities": [
+      {
+        "value": "Anderson",
+        "label": "PERSON",
+        "start": 5,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "id": "en_87",
+    "text": "Judge Jordan from East Midlands here. I would like to know more about humanistic therapy. You can reach me at 07747 182426.",
+    "entities": [
+      {
+        "value": "Judge",
+        "label": "PERSON",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "value": "Jordan",
+        "label": "PERSON",
+        "start": 6,
+        "end": 12
+      },
+      {
+        "value": "07747 182426",
+        "label": "PHONE",
+        "start": 110,
+        "end": 122
+      }
+    ]
+  },
+  {
+    "id": "en_88",
+    "text": "Hello Jayne, I'm excited to announce our new wellness program that caters to individuals above 19. Since your most recent physical showed you have brown I thought this would be of interest.",
+    "entities": [
+      {
+        "value": "Jayne",
+        "label": "PERSON",
+        "start": 6,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "id": "en_89",
+    "text": "Once approved, members of our new health community will need to access the service from a device with Mozilla/5.0 (Macintosh; U; Intel Mac OS X 10.10.2; rv:5.9) Gecko/20100101 Firefox/5.9.5. Passwords will be sent separately to Leslie.Deckow23@yahoo.com.",
+    "entities": [
+      {
+        "value": "Leslie.Deckow23@yahoo.com",
+        "label": "EMAIL",
+        "start": 228,
+        "end": 253
+      }
+    ]
+  },
+  {
+    "id": "en_90",
+    "text": "Mr. Wolff, Session reminder for 08/04/2022. Reach us at 06454.22026 for further details.",
+    "entities": [
+      {
+        "value": "Wolff",
+        "label": "PERSON",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "value": "06454.22026",
+        "label": "PHONE",
+        "start": 56,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "id": "en_91",
+    "text": "Our new Interactions curriculum is on its way! Led by Rory, this is gonna revolutionize the educational standards.",
+    "entities": [
+      {
+        "value": "Rory",
+        "label": "PERSON",
+        "start": 54,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "id": "en_92",
+    "text": "Hello Laurence Mills, could you put together some resources for our Research team on maintaining mental health during this period? Please send it to Cesar88@gmail.com once it's ready. Thank you in advance!",
+    "entities": [
+      {
+        "value": "Laurence",
+        "label": "PERSON",
+        "start": 6,
+        "end": 14
+      },
+      {
+        "value": "Mills",
+        "label": "PERSON",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "value": "Cesar88@gmail.com",
+        "label": "EMAIL",
+        "start": 149,
+        "end": 166
+      }
+    ]
+  },
+  {
+    "id": "en_93",
+    "text": "Dear parents, please meet Abdiel Quitzon, the new Future Marketing Designer for our Special Education department.",
+    "entities": [
+      {
+        "value": "Abdiel",
+        "label": "PERSON",
+        "start": 26,
+        "end": 32
+      },
+      {
+        "value": "Quitzon",
+        "label": "PERSON",
+        "start": 33,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "id": "en_94",
+    "text": "Please log into the company's email address Rosalia99@hotmail.com and encrypt it using 5Gg2Eth71KAZ, it's for the financial department.",
+    "entities": [
+      {
+        "value": "Rosalia99@hotmail.com",
+        "label": "EMAIL",
+        "start": 44,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "id": "en_95",
+    "text": "Charity's renowned workshop on Intranet is around the corner. Have you booked your slot yet? Confirm your attendance by a positive reply to Mallie.Blick@gmail.com. Looking forward to seeing you there!",
+    "entities": [
+      {
+        "value": "Charity",
+        "label": "PERSON",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "value": "Mallie.Blick@gmail.com",
+        "label": "EMAIL",
+        "start": 140,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "id": "en_96",
+    "text": "Dear Miss Stracke, our records show that you have experience in the Security industry. We have a group of students eager to gain more insights into this field. Email us at Friedrich_Crooks16@hotmail.com if you're interested.",
+    "entities": [
+      {
+        "value": "Stracke",
+        "label": "PERSON",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "value": "Friedrich_Crooks16@hotmail.com",
+        "label": "EMAIL",
+        "start": 172,
+        "end": 202
+      }
+    ]
+  },
+  {
+    "id": "en_97",
+    "text": "Hello Elody, your Product Division Producer here. Managed to schedule your therapy appointment. For payment purposes, use account Savings Account. Post payment, send me an email at Savion.McKenzie@yahoo.com.",
+    "entities": [
+      {
+        "value": "Elody",
+        "label": "PERSON",
+        "start": 6,
+        "end": 11
+      },
+      {
+        "value": "Savion.McKenzie@yahoo.com",
+        "label": "EMAIL",
+        "start": 181,
+        "end": 206
+      }
+    ]
+  },
+  {
+    "id": "en_98",
+    "text": "Hi Demarco, variations in our school uniform have been noticed. Please refer to our guidelines sent to your email address and be sure to be in full compliance by February 28, 1948.",
+    "entities": [
+      {
+        "value": "Demarco",
+        "label": "PERSON",
+        "start": 3,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "en_99",
+    "text": "Received your query on the ethics of telemed Katlynn VonRueden. While the Web is essential, protecting patient information (90-613923-795010-1, 043.0592407, 75673821175) is paramount. We'll discuss security measures in our next session.",
+    "entities": [
+      {
+        "value": "Katlynn",
+        "label": "PERSON",
+        "start": 45,
+        "end": 52
+      },
+      {
+        "value": "VonRueden",
+        "label": "PERSON",
+        "start": 53,
+        "end": 62
+      },
+      {
+        "value": "043.0592407",
+        "label": "PHONE",
+        "start": 144,
+        "end": 155
+      },
+      {
+        "value": "75673821175",
+        "label": "ID",
+        "start": 157,
+        "end": 168
+      }
+    ]
+  },
+  {
+    "id": "en_100",
+    "text": "The payment transaction from Demarco's Ethereum address, 0xcac51ecd8b62186d45bb812575c96b424b5a685a, successfully came through. The paid amount is equivalent to 921.0k in Tenge.",
+    "entities": [
+      {
+        "value": "Demarco",
+        "label": "PERSON",
+        "start": 29,
+        "end": 36
+      }
+    ]
+  }
+]

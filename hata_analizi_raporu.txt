@@ -1,0 +1,394 @@
+
+==============================================================================
+Türkçe Sentetik KVKK (100 metin | 4 kategori)
+==============================================================================
+      Yöntem Etiket  TP  FP  FN  Precision  Recall    F1  Strict_Precision  Strict_Recall  Strict_F1  Ort_Sure_ms
+       Regex PERSON   0   0  88      0.000   0.000 0.000             0.000          0.000      0.000         0.05
+       Regex  PHONE  63   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.05
+       Regex  EMAIL  47   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.05
+       Regex     ID  49   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.05
+       Regex  GENEL 159   0  88      1.000   0.644 0.783             1.000          0.644      0.783         0.05
+ Türkçe BERT PERSON  88   1   0      0.989   1.000 0.994             0.652          0.659      0.655         8.08
+ Türkçe BERT  PHONE   0   0  63      0.000   0.000 0.000             0.000          0.000      0.000         8.08
+ Türkçe BERT  EMAIL   0   0  47      0.000   0.000 0.000             0.000          0.000      0.000         8.08
+ Türkçe BERT     ID   0   0  49      0.000   0.000 0.000             0.000          0.000      0.000         8.08
+ Türkçe BERT  GENEL  88   1 159      0.989   0.356 0.524             0.652          0.235      0.345         8.08
+BERT + Regex PERSON  88   1   0      0.989   1.000 0.994             0.652          0.659      0.655         8.13
+BERT + Regex  PHONE  63   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.13
+BERT + Regex  EMAIL  47   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.13
+BERT + Regex     ID  49   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.13
+BERT + Regex  GENEL 247   1   0      0.996   1.000 0.998             0.875          0.879      0.877         8.13
+      GLiNER PERSON  88   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.11
+      GLiNER  PHONE  63   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.11
+      GLiNER  EMAIL  47   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.11
+      GLiNER     ID   0   0  49      0.000   0.000 0.000             0.000          0.000      0.000        32.11
+      GLiNER  GENEL 198   0  49      1.000   0.802 0.890             1.000          0.802      0.890        32.11
+      Hibrit PERSON  88   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.16
+      Hibrit  PHONE  63   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.16
+      Hibrit  EMAIL  47   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.16
+      Hibrit     ID  49   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.16
+      Hibrit  GENEL 247   0   0      1.000   1.000 1.000             1.000          1.000      1.000        32.16
+
+--- Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [tr_1] (PERSON) Kaçırılan: 'Akar Ziyaettin Aslan Yüksel' | Metin: Başvuru sahibi Akar Ziyaettin Aslan Yüksel (TC: 31819600198) için onay maili esrefkoruturk@example.org adresine iletildi.
+  [tr_2] (PERSON) Kaçırılan: 'Suat Şafak' | Metin: 96379402606 kimlik numaralı Suat Şafak isimli personel yarın izinlidir.
+  [tr_3] (PERSON) Kaçırılan: 'Arş. Gör. Sıylıhan Akbaş Durmuş' | Metin: Sistem kaydı: Ad Soyad: Arş. Gör. Sıylıhan Akbaş Durmuş, E-posta: unalsensoy@example.net, Kimlik No: 26155940732, Tel: 0535 259 37 53.
+  [tr_4] (PERSON) Kaçırılan: 'Öğr. Seniha İnsaf Aslan' | Metin: Başvuru sahibi Öğr. Seniha İnsaf Aslan (TC: 41034131636) için onay maili inonugumustekin@example.net adresine iletildi.
+  [tr_5] (PERSON) Kaçırılan: 'Okt. Laika Ferahdiba Bilir' | Metin: Kargo teslimatı için Okt. Laika Ferahdiba Bilir ile 05427505630 üzerinden iletişime geçiniz.
+
+--- Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Türkçe BERT | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [tr_1] (ID) Kaçırılan: '31819600198' | Metin: Başvuru sahibi Akar Ziyaettin Aslan Yüksel (TC: 31819600198) için onay maili esrefkoruturk@example.org adresine iletildi.
+  [tr_1] (EMAIL) Kaçırılan: 'esrefkoruturk@example.org' | Metin: Başvuru sahibi Akar Ziyaettin Aslan Yüksel (TC: 31819600198) için onay maili esrefkoruturk@example.org adresine iletildi.
+  [tr_2] (ID) Kaçırılan: '96379402606' | Metin: 96379402606 kimlik numaralı Suat Şafak isimli personel yarın izinlidir.
+  [tr_3] (EMAIL) Kaçırılan: 'unalsensoy@example.net' | Metin: Sistem kaydı: Ad Soyad: Arş. Gör. Sıylıhan Akbaş Durmuş, E-posta: unalsensoy@example.net, Kimlik No: 26155940732, Tel: 0535 259 37 53.
+  [tr_3] (ID) Kaçırılan: '26155940732' | Metin: Sistem kaydı: Ad Soyad: Arş. Gör. Sıylıhan Akbaş Durmuş, E-posta: unalsensoy@example.net, Kimlik No: 26155940732, Tel: 0535 259 37 53.
+
+--- Türkçe BERT | Gereksiz Maskeleme (FP - İlk 5) ---
+  [tr_5] (PERSON) Yanlış: '. Laika Ferahdiba Bilir' | Metin: Kargo teslimatı için Okt. Laika Ferahdiba Bilir ile 05427505630 üzerinden iletişime geçiniz.
+
+--- BERT + Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- BERT + Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+  [tr_5] (PERSON) Yanlış: '. Laika Ferahdiba Bilir' | Metin: Kargo teslimatı için Okt. Laika Ferahdiba Bilir ile 05427505630 üzerinden iletişime geçiniz.
+
+--- GLiNER | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [tr_1] (ID) Kaçırılan: '31819600198' | Metin: Başvuru sahibi Akar Ziyaettin Aslan Yüksel (TC: 31819600198) için onay maili esrefkoruturk@example.org adresine iletildi.
+  [tr_2] (ID) Kaçırılan: '96379402606' | Metin: 96379402606 kimlik numaralı Suat Şafak isimli personel yarın izinlidir.
+  [tr_3] (ID) Kaçırılan: '26155940732' | Metin: Sistem kaydı: Ad Soyad: Arş. Gör. Sıylıhan Akbaş Durmuş, E-posta: unalsensoy@example.net, Kimlik No: 26155940732, Tel: 0535 259 37 53.
+  [tr_4] (ID) Kaçırılan: '41034131636' | Metin: Başvuru sahibi Öğr. Seniha İnsaf Aslan (TC: 41034131636) için onay maili inonugumustekin@example.net adresine iletildi.
+  [tr_6] (ID) Kaçırılan: '60305641308' | Metin: Sözleşme 60305641308 T.C. kimlik numaralı Nazende Şehreban Eraslan Sezgin tarafından imzalanmıştır.
+
+--- GLiNER | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Hibrit | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- Hibrit | Gereksiz Maskeleme (FP - İlk 5) ---
+
+==============================================================================
+Türkçe Zorlayıcı (Edge-Case) (25 metin | 4 kategori)
+==============================================================================
+      Yöntem Etiket  TP  FP  FN  Precision  Recall    F1  Strict_Precision  Strict_Recall  Strict_F1  Ort_Sure_ms
+       Regex PERSON   0   0  20      0.000   0.000 0.000             0.000          0.000      0.000         0.03
+       Regex  PHONE  12   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.03
+       Regex  EMAIL   8   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.03
+       Regex     ID   6   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.03
+       Regex  GENEL  26   0  20      1.000   0.565 0.722             1.000          0.565      0.722         0.03
+ Türkçe BERT PERSON  20   4   0      0.833   1.000 0.909             0.750          0.900      0.818         7.80
+ Türkçe BERT  PHONE   0   0  12      0.000   0.000 0.000             0.000          0.000      0.000         7.80
+ Türkçe BERT  EMAIL   0   0   8      0.000   0.000 0.000             0.000          0.000      0.000         7.80
+ Türkçe BERT     ID   0   0   6      0.000   0.000 0.000             0.000          0.000      0.000         7.80
+ Türkçe BERT  GENEL  20   4  26      0.833   0.435 0.571             0.750          0.391      0.514         7.80
+BERT + Regex PERSON  20   2   0      0.909   1.000 0.952             0.818          0.900      0.857         7.83
+BERT + Regex  PHONE  12   0   0      1.000   1.000 1.000             1.000          1.000      1.000         7.83
+BERT + Regex  EMAIL   8   0   0      1.000   1.000 1.000             1.000          1.000      1.000         7.83
+BERT + Regex     ID   6   0   0      1.000   1.000 1.000             1.000          1.000      1.000         7.83
+BERT + Regex  GENEL  46   2   0      0.958   1.000 0.979             0.917          0.957      0.936         7.83
+      GLiNER PERSON  20   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.92
+      GLiNER  PHONE  11   0   1      1.000   0.917 0.957             1.000          0.917      0.957        22.92
+      GLiNER  EMAIL   8   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.92
+      GLiNER     ID   0   0   6      0.000   0.000 0.000             0.000          0.000      0.000        22.92
+      GLiNER  GENEL  39   0   7      1.000   0.848 0.918             1.000          0.848      0.918        22.92
+      Hibrit PERSON  20   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.95
+      Hibrit  PHONE  12   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.95
+      Hibrit  EMAIL   8   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.95
+      Hibrit     ID   6   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.95
+      Hibrit  GENEL  46   0   0      1.000   1.000 1.000             1.000          1.000      1.000        22.95
+
+--- Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [edge_01] (PERSON) Kaçırılan: 'ahmet kaya' | Metin: müşteri ahmet kaya ile 0532 411 22 33 numarasından görüşüldü.
+  [edge_02] (PERSON) Kaçırılan: 'zeynep demir' | Metin: lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.
+  [edge_03] (PERSON) Kaçırılan: 'murat çetin' | Metin: toplantıya murat çetin ve elif aksoy katılacak.
+  [edge_03] (PERSON) Kaçırılan: 'elif aksoy' | Metin: toplantıya murat çetin ve elif aksoy katılacak.
+  [edge_04] (PERSON) Kaçırılan: 'burak şahin' | Metin: kargo teslim alan kişi: burak şahin, tel: 05445556677
+
+--- Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Türkçe BERT | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [edge_01] (PHONE) Kaçırılan: '0532 411 22 33' | Metin: müşteri ahmet kaya ile 0532 411 22 33 numarasından görüşüldü.
+  [edge_02] (EMAIL) Kaçırılan: 'zeynep.demir@sirket.com.tr' | Metin: lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.
+  [edge_04] (PHONE) Kaçırılan: '05445556677' | Metin: kargo teslim alan kişi: burak şahin, tel: 05445556677
+  [edge_05] (EMAIL) Kaçırılan: 'destek@magaza.com' | Metin: Sipariş numaranız 98765432151 kargoya verildi. İletişim: destek@magaza.com
+  [edge_07] (ID) Kaçırılan: '23456789138' | Metin: Barkod: 74185296351 | TC Kimlik: 23456789138 | Ad: Selin Arslan
+
+--- Türkçe BERT | Gereksiz Maskeleme (FP - İlk 5) ---
+  [edge_02] (PERSON) Yanlış: 'ep demir' | Metin: lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.
+  [edge_02] (PERSON) Yanlış: 'demir' | Metin: lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.
+  [edge_18] (PERSON) Yanlış: 'Mühendisliği' | Metin: Ankara Üniversitesi Bilgisayar Mühendisliği bölümü toplantısı saat 14:00'te yapılacaktır.
+  [edge_24] (PERSON) Yanlış: 'teki' | Metin: Hasta Yusuf Tekin (TC:67584930260) sonuçlarını yusuf.tekin@hotmail.com üzerinden talep etti.
+
+--- BERT + Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- BERT + Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+  [edge_02] (PERSON) Yanlış: 'ep demir' | Metin: lütfen zeynep demir adına faturayı zeynep.demir@sirket.com.tr adresine atın.
+  [edge_18] (PERSON) Yanlış: 'Mühendisliği' | Metin: Ankara Üniversitesi Bilgisayar Mühendisliği bölümü toplantısı saat 14:00'te yapılacaktır.
+
+--- GLiNER | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [edge_07] (ID) Kaçırılan: '23456789138' | Metin: Barkod: 74185296351 | TC Kimlik: 23456789138 | Ad: Selin Arslan
+  [edge_09] (ID) Kaçırılan: '31415926562' | Metin: Başvuru referans no 51928374651 için Kemal Aydın (31415926562) arandı.
+  [edge_12] (ID) Kaçırılan: '45678912316' | Metin: Fatma Nur Koç'un 45678912316 numaralı kimlik fotokopisi arşivlendi.
+  [edge_17] (PHONE) Kaçırılan: '05309876543' | Metin: Bitişik yazılmış numara: 05309876543, mail: hakan.polat@firma.org
+  [edge_22] (ID) Kaçırılan: '19283746550' | Metin: İmza: Prof. Dr. İsmail Korkmaz | TC: 19283746550 | Tel: +90 532 100 20 30 | Mail: ikorkmaz@uni.edu.tr
+
+--- GLiNER | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Hibrit | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- Hibrit | Gereksiz Maskeleme (FP - İlk 5) ---
+
+==============================================================================
+Türkçe Gerçekçi Kurumsal (8 Kategori) (60 metin | 8 kategori)
+==============================================================================
+      Yöntem        Etiket  TP  FP  FN  Precision  Recall    F1  Strict_Precision  Strict_Recall  Strict_F1  Ort_Sure_ms
+       Regex        PERSON   0   0  84      0.000   0.000 0.000             0.000          0.000      0.000         0.13
+       Regex         PHONE  46   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex         EMAIL  36   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex            ID  38   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex          IBAN  32   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex   CREDIT_CARD  20   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex      LOCATION   0   0  34      0.000   0.000 0.000             0.000          0.000      0.000         0.13
+       Regex DATE_OF_BIRTH  34   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.13
+       Regex         GENEL 206   0 118      1.000   0.636 0.777             1.000          0.636      0.777         0.13
+ Türkçe BERT        PERSON  84  36   0      0.700   1.000 0.824             0.667          0.952      0.784         8.55
+ Türkçe BERT         PHONE   0   0  46      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT         EMAIL   0   0  36      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT            ID   0   0  38      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT          IBAN   0   0  32      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT   CREDIT_CARD   0   0  20      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT      LOCATION  34  76   0      0.309   1.000 0.472             0.000          0.000      0.000         8.55
+ Türkçe BERT DATE_OF_BIRTH   0   0  34      0.000   0.000 0.000             0.000          0.000      0.000         8.55
+ Türkçe BERT         GENEL 118 112 206      0.513   0.364 0.426             0.348          0.247      0.289         8.55
+BERT + Regex        PERSON  84   5   0      0.944   1.000 0.971             0.899          0.952      0.925         8.67
+BERT + Regex         PHONE  46   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex         EMAIL  36   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex            ID  38   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex          IBAN  32   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex   CREDIT_CARD  20   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex      LOCATION  34  76   0      0.309   1.000 0.472             0.000          0.000      0.000         8.67
+BERT + Regex DATE_OF_BIRTH  34   0   0      1.000   1.000 1.000             1.000          1.000      1.000         8.67
+BERT + Regex         GENEL 324  81   0      0.800   1.000 0.889             0.706          0.883      0.785         8.67
+      GLiNER        PERSON  84   0   0      1.000   1.000 1.000             0.881          0.881      0.881        23.79
+      GLiNER         PHONE  46   0   0      1.000   1.000 1.000             0.978          0.978      0.978        23.79
+      GLiNER         EMAIL  34   0   2      1.000   0.944 0.971             1.000          0.944      0.971        23.79
+      GLiNER            ID   0   0  38      0.000   0.000 0.000             0.000          0.000      0.000        23.79
+      GLiNER          IBAN   0   0  32      0.000   0.000 0.000             0.000          0.000      0.000        23.79
+      GLiNER   CREDIT_CARD  20  19   0      0.513   1.000 0.678             0.513          1.000      0.678        23.79
+      GLiNER      LOCATION  34   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.79
+      GLiNER DATE_OF_BIRTH  31   0   3      1.000   0.912 0.954             1.000          0.912      0.954        23.79
+      GLiNER         GENEL 249  19  75      0.929   0.769 0.841             0.888          0.735      0.804        23.79
+      Hibrit        PERSON  84   0   0      1.000   1.000 1.000             0.881          0.881      0.881        23.92
+      Hibrit         PHONE  46   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit         EMAIL  36   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit            ID  38   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit          IBAN  32   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit   CREDIT_CARD  20   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit      LOCATION  34   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit DATE_OF_BIRTH  34   0   0      1.000   1.000 1.000             1.000          1.000      1.000        23.92
+      Hibrit         GENEL 324   0   0      1.000   1.000 1.000             0.969          0.969      0.969        23.92
+
+--- Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [real_01] (PERSON) Kaçırılan: 'Hakan Polat' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (PERSON) Kaçırılan: 'Fatma Çelik' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (LOCATION) Kaçırılan: 'Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_02] (PERSON) Kaçırılan: 'Serkan Aksoy' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_02] (PERSON) Kaçırılan: 'Ceren Korkmaz' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+
+--- Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Türkçe BERT | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [real_01] (ID) Kaçırılan: '97869568154' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (DATE_OF_BIRTH) Kaçırılan: '03.11.1992' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (IBAN) Kaçırılan: 'TR720006109879730911417075' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (PHONE) Kaçırılan: '05501785321' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (EMAIL) Kaçırılan: 'fatma.celik68@hotmail.com' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+
+--- Türkçe BERT | Gereksiz Maskeleme (FP - İlk 5) ---
+  [real_01] (LOCATION) Yanlış: 'Muratpaşa' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (LOCATION) Yanlış: 'Antalya' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_02] (LOCATION) Yanlış: 'Konak' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_02] (LOCATION) Yanlış: 'İzmir' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_02] (PERSON) Yanlış: 'korkmaz' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+
+--- BERT + Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- BERT + Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+  [real_01] (LOCATION) Yanlış: 'Muratpaşa' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (LOCATION) Yanlış: 'Antalya' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_02] (LOCATION) Yanlış: 'Konak' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_02] (LOCATION) Yanlış: 'İzmir' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_03] (LOCATION) Yanlış: 'Konak' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Tuğba Keskin ile çalışan Serkan Aksoy (T.C. Kimlik No: 94368951982, Doğum Tarihi: 05.02.1982) arasında 0
+
+--- GLiNER | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [real_01] (ID) Kaçırılan: '97869568154' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_01] (IBAN) Kaçırılan: 'TR720006109879730911417075' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.
+  [real_02] (ID) Kaçırılan: '65879381254' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_02] (IBAN) Kaçırılan: 'TR70 0006 1069 8716 8976 8469 78' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 
+  [real_03] (ID) Kaçırılan: '94368951982' | Metin: BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Tuğba Keskin ile çalışan Serkan Aksoy (T.C. Kimlik No: 94368951982, Doğum Tarihi: 05.02.1982) arasında 0
+
+--- GLiNER | Gereksiz Maskeleme (FP - İlk 5) ---
+  [real_13] (CREDIT_CARD) Yanlış: 'TR85 0006 1018 0515 4382 9932 15' | Metin: Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Pınar Yavuz, 4976 5828 0258 2204 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR85 0006 1018 0
+  [real_14] (CREDIT_CARD) Yanlış: 'TR93 0006 1035 2814 4976 6085 65' | Metin: Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 4792 6451 5474 2841 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR93 0006 1035 
+  [real_15] (CREDIT_CARD) Yanlış: 'TR10 0006 1088 3755 5597 4754 07' | Metin: Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 4419 6898 2104 6023 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR10 0006 1088 
+  [real_16] (CREDIT_CARD) Yanlış: 'TR43 0006 1098 2229 0044 2248 52' | Metin: Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Caner Bulut, 4834 7285 5689 8328 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR43 0006 1098 2
+  [real_17] (CREDIT_CARD) Yanlış: 'TR69 0006 1031 1592 1236 3608 24' | Metin: Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 5286 6753 4789 7137 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR69 0006 1031 
+
+--- Hibrit | Kaçırılan Bilgiler (FN - İlk 5) ---
+
+--- Hibrit | Gereksiz Maskeleme (FP - İlk 5) ---
+
+==============================================================================
+İngilizce AI4Privacy (Birleştirilmiş) (100 metin | 4 kategori)
+==============================================================================
+      Yöntem Etiket  TP  FP  FN  Precision  Recall    F1  Strict_Precision  Strict_Recall  Strict_F1  Ort_Sure_ms
+       Regex PERSON   0   0  88      0.000   0.000 0.000             0.000          0.000      0.000         0.05
+       Regex  PHONE   8   0   6      1.000   0.571 0.727             1.000          0.571      0.727         0.05
+       Regex  EMAIL  24   0   0      1.000   1.000 1.000             1.000          1.000      1.000         0.05
+       Regex     ID   4   0   2      1.000   0.667 0.800             1.000          0.667      0.800         0.05
+       Regex  GENEL  36   0  96      1.000   0.273 0.429             1.000          0.273      0.429         0.05
+ Türkçe BERT PERSON  37  25  51      0.597   0.420 0.493             0.242          0.170      0.200         7.64
+ Türkçe BERT  PHONE   0   0  14      0.000   0.000 0.000             0.000          0.000      0.000         7.64
+ Türkçe BERT  EMAIL   0   0  24      0.000   0.000 0.000             0.000          0.000      0.000         7.64
+ Türkçe BERT     ID   0   0   6      0.000   0.000 0.000             0.000          0.000      0.000         7.64
+ Türkçe BERT  GENEL  37  25  95      0.597   0.280 0.381             0.242          0.114      0.155         7.64
+BERT + Regex PERSON  37  10  51      0.787   0.420 0.548             0.319          0.170      0.222         7.70
+BERT + Regex  PHONE   8   0   6      1.000   0.571 0.727             1.000          0.571      0.727         7.70
+BERT + Regex  EMAIL  24   0   0      1.000   1.000 1.000             1.000          1.000      1.000         7.70
+BERT + Regex     ID   4   0   2      1.000   0.667 0.800             1.000          0.667      0.800         7.70
+BERT + Regex  GENEL  73  10  59      0.880   0.553 0.679             0.614          0.386      0.474         7.70
+      GLiNER PERSON  86  13   2      0.869   0.977 0.920             0.687          0.773      0.727        21.33
+      GLiNER  PHONE  13   3   1      0.812   0.929 0.867             0.812          0.929      0.867        21.33
+      GLiNER  EMAIL  24   3   0      0.889   1.000 0.941             0.889          1.000      0.941        21.33
+      GLiNER     ID   3   1   3      0.750   0.500 0.600             0.750          0.500      0.600        21.33
+      GLiNER  GENEL 126  20   6      0.863   0.955 0.906             0.740          0.818      0.777        21.33
+      Hibrit PERSON  86  13   2      0.869   0.977 0.920             0.687          0.773      0.727        21.39
+      Hibrit  PHONE  13   3   1      0.812   0.929 0.867             0.812          0.929      0.867        21.39
+      Hibrit  EMAIL  24   3   0      0.889   1.000 0.941             0.889          1.000      0.941        21.39
+      Hibrit     ID   4   1   2      0.800   0.667 0.727             0.800          0.667      0.727        21.39
+      Hibrit  GENEL 127  20   5      0.864   0.962 0.910             0.741          0.826      0.781        21.39
+
+--- Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [en_1] (PERSON) Kaçırılan: 'Omer' | Metin: Dear Omer, as per our records, your license 78B5R2MVFAHJ48500 is still registered in our records for access to the educational tools. Please feedback on it's op
+  [en_2] (PERSON) Kaçırılan: 'Kattie' | Metin: Kattie could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?
+  [en_3] (PERSON) Kaçırılan: 'Carleton' | Metin: Carleton, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.
+  [en_5] (PERSON) Kaçırılan: 'Garrick Murray' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+  [en_5] (PERSON) Kaçırılan: 'Leuschke' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+
+--- Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+
+--- Türkçe BERT | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [en_3] (PERSON) Kaçırılan: 'Carleton' | Metin: Carleton, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.
+  [en_4] (EMAIL) Kaçırılan: 'Emilie_Beatty53@hotmail.com' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_5] (PERSON) Kaçırılan: 'Garrick Murray' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+  [en_5] (PERSON) Kaçırılan: 'Leuschke' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+  [en_7] (PERSON) Kaçırılan: 'Stephen' | Metin: Cardiac consult reminder for Stephen on 10/03/1976 at 4:40 AM. Commute to our clinic at S Broadway 61915, Port Diegostead near [-56.5612,-68.9245].
+
+--- Türkçe BERT | Gereksiz Maskeleme (FP - İlk 5) ---
+  [en_4] (PERSON) Yanlış: 'Emili' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_11] (PERSON) Yanlış: 'Jana_Collier' | Metin: Dr. Feeney, we'd like to share a study on Barnstable Town's education trends. It'll be an interesting reference point. I'll email it, Jana_Collier@hotmail.com, 
+  [en_18] (PERSON) Yanlış: 'ner' | Metin: Our marketing strategy focuses on Cisgenders in Baden-Württemberg with IPs in the range of 192.234.138.111 and 41bd:5dec:8ee3:c6c0:026a:fa3f:8b18:febc. For furt
+  [en_25] (PERSON) Yanlış: 'Isobel' | Metin: Dear Rocky, the results prove the efficacy of alternative medicine on people your age (40). For details, connect to Isobel_Aufderhar@gmail.com.
+  [en_29] (PERSON) Yanlış: 'Selena.Swift' | Metin: Despite several warnings, Selena.Swift continues to disrupt classes. I'd like to set a meeting with his parents Dr. Gulgowski to discuss the matter. Please reac
+
+--- BERT + Regex | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [en_3] (PERSON) Kaçırılan: 'Carleton' | Metin: Carleton, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.
+  [en_5] (PERSON) Kaçırılan: 'Garrick Murray' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+  [en_5] (PERSON) Kaçırılan: 'Leuschke' | Metin: I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.
+  [en_7] (PERSON) Kaçırılan: 'Stephen' | Metin: Cardiac consult reminder for Stephen on 10/03/1976 at 4:40 AM. Commute to our clinic at S Broadway 61915, Port Diegostead near [-56.5612,-68.9245].
+  [en_9] (PERSON) Kaçırılan: 'Emory' | Metin: Miss Emory, we have forwarded your credentials to the Orthopedics division. They are expecting your arrival tomorrow.
+
+--- BERT + Regex | Gereksiz Maskeleme (FP - İlk 5) ---
+  [en_29] (PERSON) Yanlış: 'Selena.Swift' | Metin: Despite several warnings, Selena.Swift continues to disrupt classes. I'd like to set a meeting with his parents Dr. Gulgowski to discuss the matter. Please reac
+  [en_30] (PERSON) Yanlış: 'M' | Metin: Ms. Lelah Ward, accused of hacking, had been tracked via IP address of 193.41.39.79. The system was breached using the user agent identified as Opera/10.56 (X11
+  [en_54] (PERSON) Yanlış: 'Thom' | Metin: Dear Junior, we are writing to confirm your surgery appointment on April 7, 1962. Your surgeon will be Mr. Ellis Thompson. You have been booked into suite Suite
+  [en_62] (PERSON) Yanlış: 'Hey' | Metin: Hey Ryan, can you please organize a seminar for our class on the topic of 'Nature vs Nurture' debate in Developmental Psychology? The session should start at 05
+  [en_64] (PERSON) Yanlış: '.' | Metin: Contact our corporate operations assistant Ms. Elliott Gottlieb at Tito82@hotmail.com.
+
+--- GLiNER | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [en_33] (PERSON) Kaçırılan: 'Lincoln' | Metin: Lincoln, We need the edtech survey results by 1/20.
+  [en_49] (ID) Kaçırılan: '280-41-6336' | Metin: Ethics case 101: The unauthorized disclosure of an 87 years old Trans female's 280-41-6336, 14/01/1905 data. Expect a detailed analysis on this in the next meet
+  [en_63] (ID) Kaçırılan: '75674966890' | Metin: For patient 75674966890, capability to pay via Bitcoin is activated at 3fH4cn6vvJ2DN9F66r2LjJLjLeCwXnFv3.
+  [en_95] (PERSON) Kaçırılan: 'Charity' | Metin: Charity's renowned workshop on Intranet is around the corner. Have you booked your slot yet? Confirm your attendance by a positive reply to Mallie.Blick@gmail.c
+  [en_99] (PHONE) Kaçırılan: '043.0592407' | Metin: Received your query on the ethics of telemed Katlynn VonRueden. While the Web is essential, protecting patient information (90-613923-795010-1, 043.0592407, 756
+
+--- GLiNER | Gereksiz Maskeleme (FP - İlk 5) ---
+  [en_1] (ID) Yanlış: '78B5R2MVFAHJ48500' | Metin: Dear Omer, as per our records, your license 78B5R2MVFAHJ48500 is still registered in our records for access to the educational tools. Please feedback on it's op
+  [en_2] (PERSON) Yanlış: 'Intersex person' | Metin: Kattie could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?
+  [en_4] (PERSON) Yanlış: 'Customer' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_4] (PERSON) Yanlış: 'Human Group Coordinator' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_14] (PHONE) Yanlış: '0760991685235721' | Metin: Hello Mr.Kerluke, We received your last payment, we noticed that the last four digits of your card are 0760991685235721 on our end. Please contact our office if
+
+--- Hibrit | Kaçırılan Bilgiler (FN - İlk 5) ---
+  [en_33] (PERSON) Kaçırılan: 'Lincoln' | Metin: Lincoln, We need the edtech survey results by 1/20.
+  [en_63] (ID) Kaçırılan: '75674966890' | Metin: For patient 75674966890, capability to pay via Bitcoin is activated at 3fH4cn6vvJ2DN9F66r2LjJLjLeCwXnFv3.
+  [en_95] (PERSON) Kaçırılan: 'Charity' | Metin: Charity's renowned workshop on Intranet is around the corner. Have you booked your slot yet? Confirm your attendance by a positive reply to Mallie.Blick@gmail.c
+  [en_99] (PHONE) Kaçırılan: '043.0592407' | Metin: Received your query on the ethics of telemed Katlynn VonRueden. While the Web is essential, protecting patient information (90-613923-795010-1, 043.0592407, 756
+  [en_99] (ID) Kaçırılan: '75673821175' | Metin: Received your query on the ethics of telemed Katlynn VonRueden. While the Web is essential, protecting patient information (90-613923-795010-1, 043.0592407, 756
+
+--- Hibrit | Gereksiz Maskeleme (FP - İlk 5) ---
+  [en_1] (ID) Yanlış: '78B5R2MVFAHJ48500' | Metin: Dear Omer, as per our records, your license 78B5R2MVFAHJ48500 is still registered in our records for access to the educational tools. Please feedback on it's op
+  [en_2] (PERSON) Yanlış: 'Intersex person' | Metin: Kattie could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?
+  [en_4] (PERSON) Yanlış: 'Customer' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_4] (PERSON) Yanlış: 'Human Group Coordinator' | Metin: 1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our accoun
+  [en_14] (PHONE) Yanlış: '0760991685235721' | Metin: Hello Mr.Kerluke, We received your last payment, we noticed that the last four digits of your card are 0760991685235721 on our end. Please contact our office if
+
+==============================================================================
+UZUN BELGE CHUNKING ABLASYON DENEYİ
+==============================================================================
+                           Yöntem  Belge_Sayisi  Ort_Karakter  PERSON_Recall  Precision  Recall    F1  FN  Ort_Sure_ms
+GLiNER (Tek Geçiş - Chunking Yok)             8          4610          0.667      1.000   0.333 0.500  32        88.88
+      GLiNER (Örtüşmeli Chunking)             8          4610          1.000      0.800   0.667 0.727  16       147.43
+        Hibrit (Regex + Chunking)             8          4610          1.000      0.857   1.000 0.923   0       148.67
+
+==============================================================================
+OCR GÜRÜLTÜ DAYANIKLILIK DENEYİ (simulated_ocr_noise)
+==============================================================================
+                            Kosul  Belge_Sayisi  TP  FP  FN  Precision  Recall    F1  Ort_Sure_ms
+       Dijital Metin (0% Gürültü)             8  32   0   0      1.000   1.000 1.000         19.0
+ Hafif OCR Gürültüsü (Simülasyon)             8  25   5   7      0.833   0.781 0.806         19.8
+Yüksek OCR Gürültüsü (Simülasyon)             8  13  11  19      0.542   0.406 0.464         20.7
+
+==============================================================================
+GÜVEN EŞİĞİ (THRESHOLD) HASSASİYET ANALİZİ
+==============================================================================
+                            Veri_Seti Yöntem  Eşik  Precision  Recall    F1  Strict_F1  FP  FN
+                 Türkçe Sentetik KVKK GLiNER  0.20      1.000   0.842 0.914      0.870   0  39
+                 Türkçe Sentetik KVKK Hibrit  0.20      1.000   1.000 1.000      1.000   0   0
+                 Türkçe Sentetik KVKK GLiNER  0.35      1.000   0.810 0.895      0.886   0  47
+                 Türkçe Sentetik KVKK Hibrit  0.35      1.000   1.000 1.000      1.000   0   0
+                 Türkçe Sentetik KVKK GLiNER  0.50      1.000   0.802 0.890      0.890   0  49
+                 Türkçe Sentetik KVKK Hibrit  0.50      1.000   1.000 1.000      1.000   0   0
+                 Türkçe Sentetik KVKK GLiNER  0.65      1.000   0.798 0.887      0.887   0  50
+                 Türkçe Sentetik KVKK Hibrit  0.65      1.000   0.996 0.998      0.998   0   1
+                 Türkçe Sentetik KVKK GLiNER  0.80      1.000   0.798 0.887      0.887   0  50
+                 Türkçe Sentetik KVKK Hibrit  0.80      1.000   0.996 0.998      0.998   0   1
+         Türkçe Zorlayıcı (Edge-Case) GLiNER  0.20      0.976   0.870 0.920      0.920   1   6
+         Türkçe Zorlayıcı (Edge-Case) Hibrit  0.20      0.979   1.000 0.989      0.989   1   0
+         Türkçe Zorlayıcı (Edge-Case) GLiNER  0.35      1.000   0.870 0.930      0.930   0   6
+         Türkçe Zorlayıcı (Edge-Case) Hibrit  0.35      1.000   1.000 1.000      1.000   0   0
+         Türkçe Zorlayıcı (Edge-Case) GLiNER  0.50      1.000   0.848 0.918      0.918   0   7
+         Türkçe Zorlayıcı (Edge-Case) Hibrit  0.50      1.000   1.000 1.000      1.000   0   0
+         Türkçe Zorlayıcı (Edge-Case) GLiNER  0.65      1.000   0.848 0.918      0.918   0   7
+         Türkçe Zorlayıcı (Edge-Case) Hibrit  0.65      1.000   1.000 1.000      1.000   0   0
+         Türkçe Zorlayıcı (Edge-Case) GLiNER  0.80      1.000   0.826 0.905      0.905   0   8
+         Türkçe Zorlayıcı (Edge-Case) Hibrit  0.80      1.000   1.000 1.000      1.000   0   0
+Türkçe Gerçekçi Kurumsal (8 Kategori) GLiNER  0.20      0.891   0.781 0.832      0.796  31  71
+Türkçe Gerçekçi Kurumsal (8 Kategori) Hibrit  0.20      0.967   1.000 0.983      0.953  11   0
+Türkçe Gerçekçi Kurumsal (8 Kategori) GLiNER  0.35      0.910   0.781 0.841      0.804  25  71
+Türkçe Gerçekçi Kurumsal (8 Kategori) Hibrit  0.35      0.985   1.000 0.992      0.962   5   0
+Türkçe Gerçekçi Kurumsal (8 Kategori) GLiNER  0.50      0.929   0.769 0.841      0.804  19  75
+Türkçe Gerçekçi Kurumsal (8 Kategori) Hibrit  0.50      1.000   1.000 1.000      0.969   0   0
+Türkçe Gerçekçi Kurumsal (8 Kategori) GLiNER  0.65      0.960   0.747 0.840      0.802  10  82
+Türkçe Gerçekçi Kurumsal (8 Kategori) Hibrit  0.65      1.000   1.000 1.000      0.969   0   0
+Türkçe Gerçekçi Kurumsal (8 Kategori) GLiNER  0.80      0.983   0.731 0.839      0.800   4  87
+Türkçe Gerçekçi Kurumsal (8 Kategori) Hibrit  0.80      1.000   1.000 1.000      0.969   0   0
+İngilizce AI4Privacy (Birleştirilmiş) GLiNER  0.20      0.809   0.962 0.879      0.754  30   5
+İngilizce AI4Privacy (Birleştirilmiş) Hibrit  0.20      0.821   0.970 0.889      0.764  28   4
+İngilizce AI4Privacy (Birleştirilmiş) GLiNER  0.35      0.840   0.955 0.894      0.766  24   6
+İngilizce AI4Privacy (Birleştirilmiş) Hibrit  0.35      0.852   0.962 0.904      0.776  22   5
+İngilizce AI4Privacy (Birleştirilmiş) GLiNER  0.50      0.863   0.955 0.906      0.777  20   6
+İngilizce AI4Privacy (Birleştirilmiş) Hibrit  0.50      0.864   0.962 0.910      0.781  20   5
+İngilizce AI4Privacy (Birleştirilmiş) GLiNER  0.65      0.881   0.955 0.916      0.785  17   6
+İngilizce AI4Privacy (Birleştirilmiş) Hibrit  0.65      0.882   0.962 0.920      0.790  17   5
+İngilizce AI4Privacy (Birleştirilmiş) GLiNER  0.80      0.899   0.947 0.923      0.790  14   7
+İngilizce AI4Privacy (Birleştirilmiş) Hibrit  0.80      0.900   0.955 0.926      0.794  14   6

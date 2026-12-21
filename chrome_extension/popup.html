@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KVKK Kalkanı</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <div class="shield">🛡️</div>
+      <div>
+        <div class="title">KVKK Kalkanı</div>
+        <div class="subtitle">Yerel AI Gizlilik Vekili</div>
+      </div>
+    </div>
+    <div id="statusBadge" class="badge badge-offline">● Kontrol ediliyor</div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="mask">🛡️ Maskele</button>
+    <button class="tab" data-tab="restore">🔓 Geri Çöz</button>
+    <button class="tab" data-tab="settings">⚙️ Ayar</button>
+  </div>
+
+  <div id="tab-mask" class="panel active">
+    <label for="rawInput">Ham Metin (Kişisel Veri İçeren)</label>
+    <textarea id="rawInput" rows="4" placeholder="Metni buraya yapıştırın veya ChatGPT/Gemini ekranındaki 🛡️ butonunu kullanın..."></textarea>
+    <div class="row">
+      <button id="btnMask" class="btn-primary">🛡️ Yerel API ile Maskele</button>
+      <button id="btnCopyMasked" class="btn-secondary">📋 Kopyala</button>
+    </div>
+    <div id="maskStats" class="stats hidden"></div>
+    <label for="maskedOutput">Güvenli (Maskelenmiş) Çıktı</label>
+    <textarea id="maskedOutput" rows="4" readonly placeholder="Maskeli metin burada görünecek..."></textarea>
+  </div>
+
+  <div id="tab-restore" class="panel">
+    <label for="replyInput">Yapay Zekadan Dönen Anonim Yanıt</label>
+    <textarea id="replyInput" rows="4" placeholder="[PERSON_1], [ID_1] içeren LLM yanıtını yapıştırın..."></textarea>
+    <div class="row">
+      <button id="btnRestore" class="btn-primary">🔓 Orijinal Verilere Döndür</button>
+      <button id="btnCopyRestored" class="btn-secondary">📋 Kopyala</button>
+    </div>
+    <label for="restoredOutput">Geri Çözülmüş Nihai Metin</label>
+    <textarea id="restoredOutput" rows="4" readonly placeholder="Geri çözülmüş yanıt burada görünecek..."></textarea>
+    <div id="keyInfo" class="hint">Son maskeleme anahtarı tarayıcıda yerel olarak saklanır.</div>
+  </div>
+
+  <div id="tab-settings" class="panel">
+    <label for="apiUrl">Yerel FastAPI Sunucu Adresi</label>
+    <input id="apiUrl" type="text" value="http://localhost:8000" />
+    <label for="methodSelect">Tespit Motoru</label>
+    <select id="methodSelect">
+      <option value="hybrid">Hibrit (Regex + GLiNER — Önerilen)</option>
+      <option value="hybrid_ft">Hibrit (Regex + Fine-Tuned TR)</option>
+      <option value="regex">Hızlı Kural Modu (Regex)</option>
+    </select>
+    <button id="btnSaveSettings" class="btn-primary" style="margin-top:10px; width:100%;">💾 Ayarları Kaydet</button>
+    <div class="hint" style="margin-top:8px;">
+      API'yi başlatmak için proje klasöründe:<br />
+      <code>uvicorn api:app --port 8000</code>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

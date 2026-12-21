@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+
+# Eğitilmiş büyük model ağırlıkları (100 MB GitHub limiti nedeniyle hariç; step4_finetune_gliner.py ile yeniden üretilir)
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Çalışma zamanı veritabanı, günlükler ve geçici çıktı klasörleri
+kvkk_audit.db
+*.db-journal
+feedback_log.jsonl
+gelen_belgeler/
+anonim_cikti/
+kvkk_cikti/
+
+# İşletim sistemi ve IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

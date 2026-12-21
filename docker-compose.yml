@@ -1,0 +1,29 @@
+services:
+  streamlit:
+    build: .
+    container_name: kvkk-pii-streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/app
+      - hf_cache:/root/.cache/huggingface
+      - easyocr_cache:/root/.EasyOCR
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+    command: ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: kvkk-pii-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./:/app
+      - hf_cache:/root/.cache/huggingface
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
+    restart: unless-stopped
+
+volumes:
+  hf_cache:
+  easyocr_cache:

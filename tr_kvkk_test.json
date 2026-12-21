@@ -1,0 +1,2084 @@
+[
+  {
+    "id": "tr_1",
+    "text": "Başvuru sahibi Akar Ziyaettin Aslan Yüksel (TC: 31819600198) için onay maili esrefkoruturk@example.org adresine iletildi.",
+    "entities": [
+      {
+        "value": "Akar Ziyaettin Aslan Yüksel",
+        "label": "PERSON",
+        "start": 15,
+        "end": 42
+      },
+      {
+        "value": "31819600198",
+        "label": "ID",
+        "start": 48,
+        "end": 59
+      },
+      {
+        "value": "esrefkoruturk@example.org",
+        "label": "EMAIL",
+        "start": 77,
+        "end": 102
+      }
+    ]
+  },
+  {
+    "id": "tr_2",
+    "text": "96379402606 kimlik numaralı Suat Şafak isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "96379402606",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Suat Şafak",
+        "label": "PERSON",
+        "start": 28,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "id": "tr_3",
+    "text": "Sistem kaydı: Ad Soyad: Arş. Gör. Sıylıhan Akbaş Durmuş, E-posta: unalsensoy@example.net, Kimlik No: 26155940732, Tel: 0535 259 37 53.",
+    "entities": [
+      {
+        "value": "Arş. Gör. Sıylıhan Akbaş Durmuş",
+        "label": "PERSON",
+        "start": 24,
+        "end": 55
+      },
+      {
+        "value": "unalsensoy@example.net",
+        "label": "EMAIL",
+        "start": 66,
+        "end": 88
+      },
+      {
+        "value": "26155940732",
+        "label": "ID",
+        "start": 101,
+        "end": 112
+      },
+      {
+        "value": "0535 259 37 53",
+        "label": "PHONE",
+        "start": 119,
+        "end": 133
+      }
+    ]
+  },
+  {
+    "id": "tr_4",
+    "text": "Başvuru sahibi Öğr. Seniha İnsaf Aslan (TC: 41034131636) için onay maili inonugumustekin@example.net adresine iletildi.",
+    "entities": [
+      {
+        "value": "Öğr. Seniha İnsaf Aslan",
+        "label": "PERSON",
+        "start": 15,
+        "end": 38
+      },
+      {
+        "value": "41034131636",
+        "label": "ID",
+        "start": 44,
+        "end": 55
+      },
+      {
+        "value": "inonugumustekin@example.net",
+        "label": "EMAIL",
+        "start": 73,
+        "end": 100
+      }
+    ]
+  },
+  {
+    "id": "tr_5",
+    "text": "Kargo teslimatı için Okt. Laika Ferahdiba Bilir ile 05427505630 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Okt. Laika Ferahdiba Bilir",
+        "label": "PERSON",
+        "start": 21,
+        "end": 47
+      },
+      {
+        "value": "05427505630",
+        "label": "PHONE",
+        "start": 52,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "id": "tr_6",
+    "text": "Sözleşme 60305641308 T.C. kimlik numaralı Nazende Şehreban Eraslan Sezgin tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "60305641308",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Nazende Şehreban Eraslan Sezgin",
+        "label": "PERSON",
+        "start": 42,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "id": "tr_7",
+    "text": "Sistem kaydı: Ad Soyad: Karlukhan Aslanhan Durmuş Arslan, E-posta: meleknur31@example.org, Kimlik No: 34238849674, Tel: (532) 771-73-60.",
+    "entities": [
+      {
+        "value": "Karlukhan Aslanhan Durmuş Arslan",
+        "label": "PERSON",
+        "start": 24,
+        "end": 56
+      },
+      {
+        "value": "meleknur31@example.org",
+        "label": "EMAIL",
+        "start": 67,
+        "end": 89
+      },
+      {
+        "value": "34238849674",
+        "label": "ID",
+        "start": 102,
+        "end": 113
+      },
+      {
+        "value": "(532) 771-73-60",
+        "label": "PHONE",
+        "start": 120,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "id": "tr_8",
+    "text": "Acil durumda Prof. Ferzi Asım Akdeniz aranmalı ((535) 324-27-75) veya denkelkisakurek@example.com adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Prof. Ferzi Asım Akdeniz",
+        "label": "PERSON",
+        "start": 13,
+        "end": 37
+      },
+      {
+        "value": "(535) 324-27-75",
+        "label": "PHONE",
+        "start": 48,
+        "end": 63
+      },
+      {
+        "value": "denkelkisakurek@example.com",
+        "label": "EMAIL",
+        "start": 70,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "id": "tr_9",
+    "text": "Acil durumda Dr. Nezize Feyzin Arsoy Ergül aranmalı (0544 579 77 42) veya susenaslan@example.net adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Dr. Nezize Feyzin Arsoy Ergül",
+        "label": "PERSON",
+        "start": 13,
+        "end": 42
+      },
+      {
+        "value": "0544 579 77 42",
+        "label": "PHONE",
+        "start": 53,
+        "end": 67
+      },
+      {
+        "value": "susenaslan@example.net",
+        "label": "EMAIL",
+        "start": 74,
+        "end": 96
+      }
+    ]
+  },
+  {
+    "id": "tr_10",
+    "text": "Müşterimiz Tanbay Şener, +90 553 996 43 74 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Tanbay Şener",
+        "label": "PERSON",
+        "start": 11,
+        "end": 23
+      },
+      {
+        "value": "+90 553 996 43 74",
+        "label": "PHONE",
+        "start": 25,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "id": "tr_11",
+    "text": "Müşterimiz Öğr. Kasim Aslan, 0544 431 72 12 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Öğr. Kasim Aslan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 27
+      },
+      {
+        "value": "0544 431 72 12",
+        "label": "PHONE",
+        "start": 29,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "id": "tr_12",
+    "text": "Başvuru sahibi Av. Akgöl Ülküdeş Hayrioğlu (TC: 92489638324) için onay maili easlan@example.org adresine iletildi.",
+    "entities": [
+      {
+        "value": "Av. Akgöl Ülküdeş Hayrioğlu",
+        "label": "PERSON",
+        "start": 15,
+        "end": 42
+      },
+      {
+        "value": "92489638324",
+        "label": "ID",
+        "start": 48,
+        "end": 59
+      },
+      {
+        "value": "easlan@example.org",
+        "label": "EMAIL",
+        "start": 77,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "tr_13",
+    "text": "Kargo teslimatı için Gülşa Şensoy ile (542) 787-93-57 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Gülşa Şensoy",
+        "label": "PERSON",
+        "start": 21,
+        "end": 33
+      },
+      {
+        "value": "(542) 787-93-57",
+        "label": "PHONE",
+        "start": 38,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "tr_14",
+    "text": "41051834770 kimlik numaralı Ertan Yaman isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "41051834770",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Ertan Yaman",
+        "label": "PERSON",
+        "start": 28,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "id": "tr_15",
+    "text": "47631165654 kimlik numaralı Yrd. Doç. Piran Nevsale Bilgin isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "47631165654",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Yrd. Doç. Piran Nevsale Bilgin",
+        "label": "PERSON",
+        "start": 28,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "id": "tr_16",
+    "text": "Acil durumda Balatekin Birgit Şener aranmalı (0542 984 16 96) veya tugcesafak@example.net adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Balatekin Birgit Şener",
+        "label": "PERSON",
+        "start": 13,
+        "end": 35
+      },
+      {
+        "value": "0542 984 16 96",
+        "label": "PHONE",
+        "start": 46,
+        "end": 60
+      },
+      {
+        "value": "tugcesafak@example.net",
+        "label": "EMAIL",
+        "start": 67,
+        "end": 89
+      }
+    ]
+  },
+  {
+    "id": "tr_17",
+    "text": "Lütfen qfirat@example.net adresine fatura gönderin, iletişim: +90 542 287 45 69.",
+    "entities": [
+      {
+        "value": "qfirat@example.net",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 25
+      },
+      {
+        "value": "+90 542 287 45 69",
+        "label": "PHONE",
+        "start": 62,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "id": "tr_18",
+    "text": "Lütfen tarhangunsel@example.com adresine fatura gönderin, iletişim: (542) 597-71-37.",
+    "entities": [
+      {
+        "value": "tarhangunsel@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 31
+      },
+      {
+        "value": "(542) 597-71-37",
+        "label": "PHONE",
+        "start": 68,
+        "end": 83
+      }
+    ]
+  },
+  {
+    "id": "tr_19",
+    "text": "Sözleşme 90500978862 T.C. kimlik numaralı Dilfeza Arslan tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "90500978862",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Dilfeza Arslan",
+        "label": "PERSON",
+        "start": 42,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "id": "tr_20",
+    "text": "Lütfen ferinazcamurcuoglu@example.org adresine fatura gönderin, iletişim: 0530 620 20 33.",
+    "entities": [
+      {
+        "value": "ferinazcamurcuoglu@example.org",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 37
+      },
+      {
+        "value": "0530 620 20 33",
+        "label": "PHONE",
+        "start": 74,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "id": "tr_21",
+    "text": "Başvuru sahibi Türknur Şennur Akar (TC: 53534624754) için onay maili cakircainonu@example.org adresine iletildi.",
+    "entities": [
+      {
+        "value": "Türknur Şennur Akar",
+        "label": "PERSON",
+        "start": 15,
+        "end": 34
+      },
+      {
+        "value": "53534624754",
+        "label": "ID",
+        "start": 40,
+        "end": 51
+      },
+      {
+        "value": "cakircainonu@example.org",
+        "label": "EMAIL",
+        "start": 69,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "id": "tr_22",
+    "text": "Sistem kaydı: Ad Soyad: Sümeyye Hayrioğlu, E-posta: hyildirim@example.com, Kimlik No: 28384251306, Tel: 0555 174 11 68.",
+    "entities": [
+      {
+        "value": "Sümeyye Hayrioğlu",
+        "label": "PERSON",
+        "start": 24,
+        "end": 41
+      },
+      {
+        "value": "hyildirim@example.com",
+        "label": "EMAIL",
+        "start": 52,
+        "end": 73
+      },
+      {
+        "value": "28384251306",
+        "label": "ID",
+        "start": 86,
+        "end": 97
+      },
+      {
+        "value": "0555 174 11 68",
+        "label": "PHONE",
+        "start": 104,
+        "end": 118
+      }
+    ]
+  },
+  {
+    "id": "tr_23",
+    "text": "Sistem kaydı: Ad Soyad: Hayrünnisa Ağbegim Yüksel, E-posta: corlusemsinisa@example.com, Kimlik No: 90841241144, Tel: 05352616679.",
+    "entities": [
+      {
+        "value": "Hayrünnisa Ağbegim Yüksel",
+        "label": "PERSON",
+        "start": 24,
+        "end": 49
+      },
+      {
+        "value": "corlusemsinisa@example.com",
+        "label": "EMAIL",
+        "start": 60,
+        "end": 86
+      },
+      {
+        "value": "90841241144",
+        "label": "ID",
+        "start": 99,
+        "end": 110
+      },
+      {
+        "value": "05352616679",
+        "label": "PHONE",
+        "start": 117,
+        "end": 128
+      }
+    ]
+  },
+  {
+    "id": "tr_24",
+    "text": "Lütfen erincerulker@example.com adresine fatura gönderin, iletişim: 05353888736.",
+    "entities": [
+      {
+        "value": "erincerulker@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 31
+      },
+      {
+        "value": "05353888736",
+        "label": "PHONE",
+        "start": 68,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "id": "tr_25",
+    "text": "Müşterimiz Çev. Rezzak Bilge, 05304412691 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Çev. Rezzak Bilge",
+        "label": "PERSON",
+        "start": 11,
+        "end": 28
+      },
+      {
+        "value": "05304412691",
+        "label": "PHONE",
+        "start": 30,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "id": "tr_26",
+    "text": "Müşterimiz Yayak Hançer, +90 555 478 84 80 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Yayak Hançer",
+        "label": "PERSON",
+        "start": 11,
+        "end": 23
+      },
+      {
+        "value": "+90 555 478 84 80",
+        "label": "PHONE",
+        "start": 25,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "id": "tr_27",
+    "text": "Başvuru sahibi Arş. Gör. Serma Duyguhan Yüksel Bilgin (TC: 42260256322) için onay maili samaakinal@example.net adresine iletildi.",
+    "entities": [
+      {
+        "value": "Arş. Gör. Serma Duyguhan Yüksel Bilgin",
+        "label": "PERSON",
+        "start": 15,
+        "end": 53
+      },
+      {
+        "value": "42260256322",
+        "label": "ID",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "samaakinal@example.net",
+        "label": "EMAIL",
+        "start": 88,
+        "end": 110
+      }
+    ]
+  },
+  {
+    "id": "tr_28",
+    "text": "Kargo teslimatı için Yrd. Doç. Duruk Abdülahat Erdoğan ile (532) 906-99-23 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Yrd. Doç. Duruk Abdülahat Erdoğan",
+        "label": "PERSON",
+        "start": 21,
+        "end": 54
+      },
+      {
+        "value": "(532) 906-99-23",
+        "label": "PHONE",
+        "start": 59,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "tr_29",
+    "text": "Müşterimiz Belkize Zorlu, 05532976152 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Belkize Zorlu",
+        "label": "PERSON",
+        "start": 11,
+        "end": 24
+      },
+      {
+        "value": "05532976152",
+        "label": "PHONE",
+        "start": 26,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "id": "tr_30",
+    "text": "Kargo teslimatı için Sakip Yaman ile 0532 694 43 14 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Sakip Yaman",
+        "label": "PERSON",
+        "start": 21,
+        "end": 32
+      },
+      {
+        "value": "0532 694 43 14",
+        "label": "PHONE",
+        "start": 37,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_31",
+    "text": "66159514850 kimlik numaralı Öğr. Canan Canseven Ülker isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "66159514850",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Öğr. Canan Canseven Ülker",
+        "label": "PERSON",
+        "start": 28,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "id": "tr_32",
+    "text": "Kargo teslimatı için Av. Ayşenur Canur Yorulmaz Gülen ile 05535185161 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Av. Ayşenur Canur Yorulmaz Gülen",
+        "label": "PERSON",
+        "start": 21,
+        "end": 53
+      },
+      {
+        "value": "05535185161",
+        "label": "PHONE",
+        "start": 58,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "id": "tr_33",
+    "text": "Acil durumda Uz. Sadiye Gülbiye Aslan Ertaş aranmalı (05449531048) veya binbasardumanli@example.net adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Uz. Sadiye Gülbiye Aslan Ertaş",
+        "label": "PERSON",
+        "start": 13,
+        "end": 43
+      },
+      {
+        "value": "05449531048",
+        "label": "PHONE",
+        "start": 54,
+        "end": 65
+      },
+      {
+        "value": "binbasardumanli@example.net",
+        "label": "EMAIL",
+        "start": 72,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "id": "tr_34",
+    "text": "Sözleşme 58951343356 T.C. kimlik numaralı Aliihsan Tunahan Duran Karadeniz tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "58951343356",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Aliihsan Tunahan Duran Karadeniz",
+        "label": "PERSON",
+        "start": 42,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "tr_35",
+    "text": "Lütfen dakcay@example.org adresine fatura gönderin, iletişim: 0530 147 41 70.",
+    "entities": [
+      {
+        "value": "dakcay@example.org",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 25
+      },
+      {
+        "value": "0530 147 41 70",
+        "label": "PHONE",
+        "start": 62,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "id": "tr_36",
+    "text": "Müşterimiz Adal Kısakürek Eraslan, +90 555 981 23 64 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Adal Kısakürek Eraslan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 33
+      },
+      {
+        "value": "+90 555 981 23 64",
+        "label": "PHONE",
+        "start": 35,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "id": "tr_37",
+    "text": "Sözleşme 89868727724 T.C. kimlik numaralı Uz. Gülev Arslan Bilir tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "89868727724",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Uz. Gülev Arslan Bilir",
+        "label": "PERSON",
+        "start": 42,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "id": "tr_38",
+    "text": "Kargo teslimatı için Çakırca Gücal Yorulmaz ile (555) 353-91-45 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Çakırca Gücal Yorulmaz",
+        "label": "PERSON",
+        "start": 21,
+        "end": 43
+      },
+      {
+        "value": "(555) 353-91-45",
+        "label": "PHONE",
+        "start": 48,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "id": "tr_39",
+    "text": "Başvuru sahibi Bay Oruç Çorlu (TC: 41665876036) için onay maili berentevetoglu@example.org adresine iletildi.",
+    "entities": [
+      {
+        "value": "Bay Oruç Çorlu",
+        "label": "PERSON",
+        "start": 15,
+        "end": 29
+      },
+      {
+        "value": "41665876036",
+        "label": "ID",
+        "start": 35,
+        "end": 46
+      },
+      {
+        "value": "berentevetoglu@example.org",
+        "label": "EMAIL",
+        "start": 64,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "id": "tr_40",
+    "text": "77054668890 kimlik numaralı Öğr. Baydu Serda Yüksel isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "77054668890",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Öğr. Baydu Serda Yüksel",
+        "label": "PERSON",
+        "start": 28,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_41",
+    "text": "16562729884 kimlik numaralı Kader Bilir isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "16562729884",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Kader Bilir",
+        "label": "PERSON",
+        "start": 28,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "id": "tr_42",
+    "text": "Müşterimiz Sevginur Misra İhsanoğlu, 0542 706 82 94 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Sevginur Misra İhsanoğlu",
+        "label": "PERSON",
+        "start": 11,
+        "end": 35
+      },
+      {
+        "value": "0542 706 82 94",
+        "label": "PHONE",
+        "start": 37,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_43",
+    "text": "74170805338 kimlik numaralı Aru Safet Bilir Zorlu isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "74170805338",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Aru Safet Bilir Zorlu",
+        "label": "PERSON",
+        "start": 28,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "id": "tr_44",
+    "text": "Başvuru sahibi Lüfen Ferhan Dumanlı Karadeniz (TC: 40923271996) için onay maili nihan80@example.net adresine iletildi.",
+    "entities": [
+      {
+        "value": "Lüfen Ferhan Dumanlı Karadeniz",
+        "label": "PERSON",
+        "start": 15,
+        "end": 45
+      },
+      {
+        "value": "40923271996",
+        "label": "ID",
+        "start": 51,
+        "end": 62
+      },
+      {
+        "value": "nihan80@example.net",
+        "label": "EMAIL",
+        "start": 80,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "id": "tr_45",
+    "text": "22419049630 kimlik numaralı Cuheyna Enfes Eraslan isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "22419049630",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Cuheyna Enfes Eraslan",
+        "label": "PERSON",
+        "start": 28,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "id": "tr_46",
+    "text": "Acil durumda Esenbay Arslan aranmalı (+90 553 303 19 85) veya ucgulsama@example.org adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Esenbay Arslan",
+        "label": "PERSON",
+        "start": 13,
+        "end": 27
+      },
+      {
+        "value": "+90 553 303 19 85",
+        "label": "PHONE",
+        "start": 38,
+        "end": 55
+      },
+      {
+        "value": "ucgulsama@example.org",
+        "label": "EMAIL",
+        "start": 62,
+        "end": 83
+      }
+    ]
+  },
+  {
+    "id": "tr_47",
+    "text": "Sistem kaydı: Ad Soyad: Tülin Soylu, E-posta: acikel16@example.com, Kimlik No: 77165726236, Tel: 0530 618 92 53.",
+    "entities": [
+      {
+        "value": "Tülin Soylu",
+        "label": "PERSON",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "value": "acikel16@example.com",
+        "label": "EMAIL",
+        "start": 46,
+        "end": 66
+      },
+      {
+        "value": "77165726236",
+        "label": "ID",
+        "start": 79,
+        "end": 90
+      },
+      {
+        "value": "0530 618 92 53",
+        "label": "PHONE",
+        "start": 97,
+        "end": 111
+      }
+    ]
+  },
+  {
+    "id": "tr_48",
+    "text": "Kargo teslimatı için Abdulkadir Güçyeter Öcalan ile (544) 927-78-71 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Abdulkadir Güçyeter Öcalan",
+        "label": "PERSON",
+        "start": 21,
+        "end": 47
+      },
+      {
+        "value": "(544) 927-78-71",
+        "label": "PHONE",
+        "start": 52,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "id": "tr_49",
+    "text": "Sözleşme 17527354554 T.C. kimlik numaralı Arş. Gör. Salimet Övün Yılmaz Demir tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "17527354554",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Arş. Gör. Salimet Övün Yılmaz Demir",
+        "label": "PERSON",
+        "start": 42,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "id": "tr_50",
+    "text": "Kargo teslimatı için İyiyürek Kanpulat Zengin ile 0544 818 45 81 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "İyiyürek Kanpulat Zengin",
+        "label": "PERSON",
+        "start": 21,
+        "end": 45
+      },
+      {
+        "value": "0544 818 45 81",
+        "label": "PHONE",
+        "start": 50,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "id": "tr_51",
+    "text": "Sözleşme 46349578848 T.C. kimlik numaralı Nezize Aygönenç Akçay tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "46349578848",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Nezize Aygönenç Akçay",
+        "label": "PERSON",
+        "start": 42,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "id": "tr_52",
+    "text": "Sistem kaydı: Ad Soyad: Yrd. Doç. Fehmiye Havali Bilge, E-posta: hukumdarakgunduz@example.com, Kimlik No: 84443135192, Tel: 05428638052.",
+    "entities": [
+      {
+        "value": "Yrd. Doç. Fehmiye Havali Bilge",
+        "label": "PERSON",
+        "start": 24,
+        "end": 54
+      },
+      {
+        "value": "hukumdarakgunduz@example.com",
+        "label": "EMAIL",
+        "start": 65,
+        "end": 93
+      },
+      {
+        "value": "84443135192",
+        "label": "ID",
+        "start": 106,
+        "end": 117
+      },
+      {
+        "value": "05428638052",
+        "label": "PHONE",
+        "start": 124,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "id": "tr_53",
+    "text": "Lütfen ilkim34@example.org adresine fatura gönderin, iletişim: 05323217145.",
+    "entities": [
+      {
+        "value": "ilkim34@example.org",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 26
+      },
+      {
+        "value": "05323217145",
+        "label": "PHONE",
+        "start": 63,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "id": "tr_54",
+    "text": "Lütfen koruganalemdar@example.com adresine fatura gönderin, iletişim: 05351461680.",
+    "entities": [
+      {
+        "value": "koruganalemdar@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 33
+      },
+      {
+        "value": "05351461680",
+        "label": "PHONE",
+        "start": 70,
+        "end": 81
+      }
+    ]
+  },
+  {
+    "id": "tr_55",
+    "text": "Sistem kaydı: Ad Soyad: Merva Haliye Bilgin Yıldırım, E-posta: ozsozlusama@example.com, Kimlik No: 26719022942, Tel: 0532 152 42 71.",
+    "entities": [
+      {
+        "value": "Merva Haliye Bilgin Yıldırım",
+        "label": "PERSON",
+        "start": 24,
+        "end": 52
+      },
+      {
+        "value": "ozsozlusama@example.com",
+        "label": "EMAIL",
+        "start": 63,
+        "end": 86
+      },
+      {
+        "value": "26719022942",
+        "label": "ID",
+        "start": 99,
+        "end": 110
+      },
+      {
+        "value": "0532 152 42 71",
+        "label": "PHONE",
+        "start": 117,
+        "end": 131
+      }
+    ]
+  },
+  {
+    "id": "tr_56",
+    "text": "Kargo teslimatı için Önel Aslan ile (530) 354-25-81 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Önel Aslan",
+        "label": "PERSON",
+        "start": 21,
+        "end": 31
+      },
+      {
+        "value": "(530) 354-25-81",
+        "label": "PHONE",
+        "start": 36,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_57",
+    "text": "Müşterimiz Arıpınar Demir, +90 544 857 22 36 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Arıpınar Demir",
+        "label": "PERSON",
+        "start": 11,
+        "end": 25
+      },
+      {
+        "value": "+90 544 857 22 36",
+        "label": "PHONE",
+        "start": 27,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "id": "tr_58",
+    "text": "Acil durumda Sözer Merdi Ergül Gül aranmalı (05428058670) veya alize98@example.org adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Sözer Merdi Ergül Gül",
+        "label": "PERSON",
+        "start": 13,
+        "end": 34
+      },
+      {
+        "value": "05428058670",
+        "label": "PHONE",
+        "start": 45,
+        "end": 56
+      },
+      {
+        "value": "alize98@example.org",
+        "label": "EMAIL",
+        "start": 63,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "id": "tr_59",
+    "text": "52102499428 kimlik numaralı Ünsever Akar Eraslan isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "52102499428",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Ünsever Akar Eraslan",
+        "label": "PERSON",
+        "start": 28,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "id": "tr_60",
+    "text": "Sözleşme 58877190690 T.C. kimlik numaralı Jankat Şafak tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "58877190690",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Jankat Şafak",
+        "label": "PERSON",
+        "start": 42,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "tr_61",
+    "text": "Sistem kaydı: Ad Soyad: Edaviye Gül, E-posta: ferhan46@example.com, Kimlik No: 14902787402, Tel: +90 544 356 13 21.",
+    "entities": [
+      {
+        "value": "Edaviye Gül",
+        "label": "PERSON",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "value": "ferhan46@example.com",
+        "label": "EMAIL",
+        "start": 46,
+        "end": 66
+      },
+      {
+        "value": "14902787402",
+        "label": "ID",
+        "start": 79,
+        "end": 90
+      },
+      {
+        "value": "+90 544 356 13 21",
+        "label": "PHONE",
+        "start": 97,
+        "end": 114
+      }
+    ]
+  },
+  {
+    "id": "tr_62",
+    "text": "Lütfen sahmettinulker@example.com adresine fatura gönderin, iletişim: 0544 546 91 72.",
+    "entities": [
+      {
+        "value": "sahmettinulker@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 33
+      },
+      {
+        "value": "0544 546 91 72",
+        "label": "PHONE",
+        "start": 70,
+        "end": 84
+      }
+    ]
+  },
+  {
+    "id": "tr_63",
+    "text": "Sözleşme 81545168042 T.C. kimlik numaralı Yrd. Doç. Seracettin Hançer tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "81545168042",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Yrd. Doç. Seracettin Hançer",
+        "label": "PERSON",
+        "start": 42,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "id": "tr_64",
+    "text": "Sözleşme 87034824758 T.C. kimlik numaralı Gülözge Sanur Çetin tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "87034824758",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Gülözge Sanur Çetin",
+        "label": "PERSON",
+        "start": 42,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "id": "tr_65",
+    "text": "Sözleşme 34808613148 T.C. kimlik numaralı Ozansü Güçlü tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "34808613148",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Ozansü Güçlü",
+        "label": "PERSON",
+        "start": 42,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "tr_66",
+    "text": "Sözleşme 94677378258 T.C. kimlik numaralı Büşranur Alemdar tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "94677378258",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Büşranur Alemdar",
+        "label": "PERSON",
+        "start": 42,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "id": "tr_67",
+    "text": "Acil durumda Bilender Yıldırım aranmalı (0532 713 75 27) veya yukselcanan@example.net adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Bilender Yıldırım",
+        "label": "PERSON",
+        "start": 13,
+        "end": 30
+      },
+      {
+        "value": "0532 713 75 27",
+        "label": "PHONE",
+        "start": 41,
+        "end": 55
+      },
+      {
+        "value": "yukselcanan@example.net",
+        "label": "EMAIL",
+        "start": 62,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "id": "tr_68",
+    "text": "Sözleşme 65886753334 T.C. kimlik numaralı Möhsim Seven tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "65886753334",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Möhsim Seven",
+        "label": "PERSON",
+        "start": 42,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "tr_69",
+    "text": "Acil durumda Öğr. Heva Manço Şensoy aranmalı (05329766215) veya akcaydorukhan@example.com adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Öğr. Heva Manço Şensoy",
+        "label": "PERSON",
+        "start": 13,
+        "end": 35
+      },
+      {
+        "value": "05329766215",
+        "label": "PHONE",
+        "start": 46,
+        "end": 57
+      },
+      {
+        "value": "akcaydorukhan@example.com",
+        "label": "EMAIL",
+        "start": 64,
+        "end": 89
+      }
+    ]
+  },
+  {
+    "id": "tr_70",
+    "text": "Sistem kaydı: Ad Soyad: Uz. Ülfet Vaysal Fırat, E-posta: jyorulmaz@example.org, Kimlik No: 12621745918, Tel: (555) 202-66-22.",
+    "entities": [
+      {
+        "value": "Uz. Ülfet Vaysal Fırat",
+        "label": "PERSON",
+        "start": 24,
+        "end": 46
+      },
+      {
+        "value": "jyorulmaz@example.org",
+        "label": "EMAIL",
+        "start": 57,
+        "end": 78
+      },
+      {
+        "value": "12621745918",
+        "label": "ID",
+        "start": 91,
+        "end": 102
+      },
+      {
+        "value": "(555) 202-66-22",
+        "label": "PHONE",
+        "start": 109,
+        "end": 124
+      }
+    ]
+  },
+  {
+    "id": "tr_71",
+    "text": "Acil durumda Mücellib Bektaşi Sezgin Ertaş aranmalı ((553) 182-52-96) veya asiman98@example.com adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Mücellib Bektaşi Sezgin Ertaş",
+        "label": "PERSON",
+        "start": 13,
+        "end": 42
+      },
+      {
+        "value": "(553) 182-52-96",
+        "label": "PHONE",
+        "start": 53,
+        "end": 68
+      },
+      {
+        "value": "asiman98@example.com",
+        "label": "EMAIL",
+        "start": 75,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "tr_72",
+    "text": "Başvuru sahibi Uz. Subutiye Serda Eraslan İnönü (TC: 34005045506) için onay maili rifkiyeaslan@example.net adresine iletildi.",
+    "entities": [
+      {
+        "value": "Uz. Subutiye Serda Eraslan İnönü",
+        "label": "PERSON",
+        "start": 15,
+        "end": 47
+      },
+      {
+        "value": "34005045506",
+        "label": "ID",
+        "start": 53,
+        "end": 64
+      },
+      {
+        "value": "rifkiyeaslan@example.net",
+        "label": "EMAIL",
+        "start": 82,
+        "end": 106
+      }
+    ]
+  },
+  {
+    "id": "tr_73",
+    "text": "Acil durumda Dr. Hayel Aslan Dumanlı aranmalı (+90 532 350 77 62) veya demirelserhatmehmet@example.org adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Dr. Hayel Aslan Dumanlı",
+        "label": "PERSON",
+        "start": 13,
+        "end": 36
+      },
+      {
+        "value": "+90 532 350 77 62",
+        "label": "PHONE",
+        "start": 47,
+        "end": 64
+      },
+      {
+        "value": "demirelserhatmehmet@example.org",
+        "label": "EMAIL",
+        "start": 71,
+        "end": 102
+      }
+    ]
+  },
+  {
+    "id": "tr_74",
+    "text": "Lütfen yamangiz@example.org adresine fatura gönderin, iletişim: (532) 572-91-42.",
+    "entities": [
+      {
+        "value": "yamangiz@example.org",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 27
+      },
+      {
+        "value": "(532) 572-91-42",
+        "label": "PHONE",
+        "start": 64,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "id": "tr_75",
+    "text": "Kargo teslimatı için Fayize Demirel Bilir ile (553) 534-98-42 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Fayize Demirel Bilir",
+        "label": "PERSON",
+        "start": 21,
+        "end": 41
+      },
+      {
+        "value": "(553) 534-98-42",
+        "label": "PHONE",
+        "start": 46,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "id": "tr_76",
+    "text": "Kargo teslimatı için Öğr. Balca Gülsü Karadeniz Seven ile (553) 402-12-94 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Öğr. Balca Gülsü Karadeniz Seven",
+        "label": "PERSON",
+        "start": 21,
+        "end": 53
+      },
+      {
+        "value": "(553) 402-12-94",
+        "label": "PHONE",
+        "start": 58,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "id": "tr_77",
+    "text": "Sistem kaydı: Ad Soyad: Çoğay Durdu, E-posta: aguclu@example.com, Kimlik No: 31047095278, Tel: 05327513489.",
+    "entities": [
+      {
+        "value": "Çoğay Durdu",
+        "label": "PERSON",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "value": "aguclu@example.com",
+        "label": "EMAIL",
+        "start": 46,
+        "end": 64
+      },
+      {
+        "value": "31047095278",
+        "label": "ID",
+        "start": 77,
+        "end": 88
+      },
+      {
+        "value": "05327513489",
+        "label": "PHONE",
+        "start": 95,
+        "end": 106
+      }
+    ]
+  },
+  {
+    "id": "tr_78",
+    "text": "Başvuru sahibi Orçin Sabihe Duran (TC: 38588424710) için onay maili dursadiyebilgin@example.com adresine iletildi.",
+    "entities": [
+      {
+        "value": "Orçin Sabihe Duran",
+        "label": "PERSON",
+        "start": 15,
+        "end": 33
+      },
+      {
+        "value": "38588424710",
+        "label": "ID",
+        "start": 39,
+        "end": 50
+      },
+      {
+        "value": "dursadiyebilgin@example.com",
+        "label": "EMAIL",
+        "start": 68,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "tr_79",
+    "text": "Kargo teslimatı için Öğr. Asiman Oluş Şama ile (553) 991-53-24 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Öğr. Asiman Oluş Şama",
+        "label": "PERSON",
+        "start": 21,
+        "end": 42
+      },
+      {
+        "value": "(553) 991-53-24",
+        "label": "PHONE",
+        "start": 47,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "id": "tr_80",
+    "text": "Kargo teslimatı için Tayyip Duran ile 05442266857 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Tayyip Duran",
+        "label": "PERSON",
+        "start": 21,
+        "end": 33
+      },
+      {
+        "value": "05442266857",
+        "label": "PHONE",
+        "start": 38,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "id": "tr_81",
+    "text": "71200471136 kimlik numaralı Atatöre Şensoy isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "71200471136",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Atatöre Şensoy",
+        "label": "PERSON",
+        "start": 28,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "id": "tr_82",
+    "text": "96926179616 kimlik numaralı Erkılıç Kasim Hayrioğlu isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "96926179616",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Erkılıç Kasim Hayrioğlu",
+        "label": "PERSON",
+        "start": 28,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_83",
+    "text": "Kargo teslimatı için Laika İnönü Akça ile (530) 806-57-37 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Laika İnönü Akça",
+        "label": "PERSON",
+        "start": 21,
+        "end": 37
+      },
+      {
+        "value": "(530) 806-57-37",
+        "label": "PHONE",
+        "start": 42,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "id": "tr_84",
+    "text": "Kargo teslimatı için Çamok Duran ile +90 532 225 68 21 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Çamok Duran",
+        "label": "PERSON",
+        "start": 21,
+        "end": 32
+      },
+      {
+        "value": "+90 532 225 68 21",
+        "label": "PHONE",
+        "start": 37,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "tr_85",
+    "text": "14228421004 kimlik numaralı Özaslan Şensoy isimli personel yarın izinlidir.",
+    "entities": [
+      {
+        "value": "14228421004",
+        "label": "ID",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "value": "Özaslan Şensoy",
+        "label": "PERSON",
+        "start": 28,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "id": "tr_86",
+    "text": "Lütfen nevsalyaman@example.com adresine fatura gönderin, iletişim: 05304664085.",
+    "entities": [
+      {
+        "value": "nevsalyaman@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 30
+      },
+      {
+        "value": "05304664085",
+        "label": "PHONE",
+        "start": 67,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "id": "tr_87",
+    "text": "Sözleşme 88390847030 T.C. kimlik numaralı Seler Durdali Ertaş Sezer tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "88390847030",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Seler Durdali Ertaş Sezer",
+        "label": "PERSON",
+        "start": 42,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "id": "tr_88",
+    "text": "Müşterimiz Över İlalmış Aksu Hançer, 0542 967 61 64 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Över İlalmış Aksu Hançer",
+        "label": "PERSON",
+        "start": 11,
+        "end": 35
+      },
+      {
+        "value": "0542 967 61 64",
+        "label": "PHONE",
+        "start": 37,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "id": "tr_89",
+    "text": "Kargo teslimatı için Permun Akça Demirel ile 05447488480 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Permun Akça Demirel",
+        "label": "PERSON",
+        "start": 21,
+        "end": 40
+      },
+      {
+        "value": "05447488480",
+        "label": "PHONE",
+        "start": 45,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "id": "tr_90",
+    "text": "Başvuru sahibi Dr. Vedat Önel Hançer (TC: 77365766186) için onay maili cetinkubran@example.org adresine iletildi.",
+    "entities": [
+      {
+        "value": "Dr. Vedat Önel Hançer",
+        "label": "PERSON",
+        "start": 15,
+        "end": 36
+      },
+      {
+        "value": "77365766186",
+        "label": "ID",
+        "start": 42,
+        "end": 53
+      },
+      {
+        "value": "cetinkubran@example.org",
+        "label": "EMAIL",
+        "start": 71,
+        "end": 94
+      }
+    ]
+  },
+  {
+    "id": "tr_91",
+    "text": "Sistem kaydı: Ad Soyad: Yıldız Samahat Ülker Arsoy, E-posta: zorlusehel@example.com, Kimlik No: 37111161528, Tel: 05424209542.",
+    "entities": [
+      {
+        "value": "Yıldız Samahat Ülker Arsoy",
+        "label": "PERSON",
+        "start": 24,
+        "end": 50
+      },
+      {
+        "value": "zorlusehel@example.com",
+        "label": "EMAIL",
+        "start": 61,
+        "end": 83
+      },
+      {
+        "value": "37111161528",
+        "label": "ID",
+        "start": 96,
+        "end": 107
+      },
+      {
+        "value": "05424209542",
+        "label": "PHONE",
+        "start": 114,
+        "end": 125
+      }
+    ]
+  },
+  {
+    "id": "tr_92",
+    "text": "Lütfen bsakarya@example.com adresine fatura gönderin, iletişim: 05441618581.",
+    "entities": [
+      {
+        "value": "bsakarya@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 27
+      },
+      {
+        "value": "05441618581",
+        "label": "PHONE",
+        "start": 64,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "id": "tr_93",
+    "text": "Başvuru sahibi Doç. Fayize Sebigül Akçay Gül (TC: 41585149388) için onay maili nurey87@example.com adresine iletildi.",
+    "entities": [
+      {
+        "value": "Doç. Fayize Sebigül Akçay Gül",
+        "label": "PERSON",
+        "start": 15,
+        "end": 44
+      },
+      {
+        "value": "41585149388",
+        "label": "ID",
+        "start": 50,
+        "end": 61
+      },
+      {
+        "value": "nurey87@example.com",
+        "label": "EMAIL",
+        "start": 79,
+        "end": 98
+      }
+    ]
+  },
+  {
+    "id": "tr_94",
+    "text": "Acil durumda Av. İsra Kezban Hayrioğlu aranmalı (0555 674 89 88) veya candenizaslan@example.com adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Av. İsra Kezban Hayrioğlu",
+        "label": "PERSON",
+        "start": 13,
+        "end": 38
+      },
+      {
+        "value": "0555 674 89 88",
+        "label": "PHONE",
+        "start": 49,
+        "end": 63
+      },
+      {
+        "value": "candenizaslan@example.com",
+        "label": "EMAIL",
+        "start": 70,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "id": "tr_95",
+    "text": "Lütfen bsama@example.com adresine fatura gönderin, iletişim: +90 544 773 61 18.",
+    "entities": [
+      {
+        "value": "bsama@example.com",
+        "label": "EMAIL",
+        "start": 7,
+        "end": 24
+      },
+      {
+        "value": "+90 544 773 61 18",
+        "label": "PHONE",
+        "start": 61,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "id": "tr_96",
+    "text": "Sistem kaydı: Ad Soyad: Gülbeyan Soylu, E-posta: yankisezgin@example.com, Kimlik No: 12290147624, Tel: 0535 838 51 82.",
+    "entities": [
+      {
+        "value": "Gülbeyan Soylu",
+        "label": "PERSON",
+        "start": 24,
+        "end": 38
+      },
+      {
+        "value": "yankisezgin@example.com",
+        "label": "EMAIL",
+        "start": 49,
+        "end": 72
+      },
+      {
+        "value": "12290147624",
+        "label": "ID",
+        "start": 85,
+        "end": 96
+      },
+      {
+        "value": "0535 838 51 82",
+        "label": "PHONE",
+        "start": 103,
+        "end": 117
+      }
+    ]
+  },
+  {
+    "id": "tr_97",
+    "text": "Sözleşme 91561497866 T.C. kimlik numaralı Lerze Akgündüz tarafından imzalanmıştır.",
+    "entities": [
+      {
+        "value": "91561497866",
+        "label": "ID",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "value": "Lerze Akgündüz",
+        "label": "PERSON",
+        "start": 42,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "id": "tr_98",
+    "text": "Kargo teslimatı için Eral Gül ile 0530 325 60 86 üzerinden iletişime geçiniz.",
+    "entities": [
+      {
+        "value": "Eral Gül",
+        "label": "PERSON",
+        "start": 21,
+        "end": 29
+      },
+      {
+        "value": "0530 325 60 86",
+        "label": "PHONE",
+        "start": 34,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "id": "tr_99",
+    "text": "Müşterimiz Dr. Tanses Dumanlı Çetin, +90 542 864 65 32 numaralı telefondan aranmak istiyor.",
+    "entities": [
+      {
+        "value": "Dr. Tanses Dumanlı Çetin",
+        "label": "PERSON",
+        "start": 11,
+        "end": 35
+      },
+      {
+        "value": "+90 542 864 65 32",
+        "label": "PHONE",
+        "start": 37,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "id": "tr_100",
+    "text": "Acil durumda Heva Hançer Ülker aranmalı ((530) 570-19-50) veya burcuhan88@example.com adresine yazılmalıdır.",
+    "entities": [
+      {
+        "value": "Heva Hançer Ülker",
+        "label": "PERSON",
+        "start": 13,
+        "end": 30
+      },
+      {
+        "value": "(530) 570-19-50",
+        "label": "PHONE",
+        "start": 41,
+        "end": 56
+      },
+      {
+        "value": "burcuhan88@example.com",
+        "label": "EMAIL",
+        "start": 63,
+        "end": 85
+      }
+    ]
+  }
+]

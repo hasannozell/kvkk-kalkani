@@ -1,0 +1,2360 @@
+[
+  {
+    "id": "real_01",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Hakan Polat ile çalışan Fatma Çelik (T.C. Kimlik No: 97869568154, Doğum Tarihi: 03.11.1992) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya olup maaş ödemesi TR720006109879730911417075 hesabına yapılacaktır. Acil iletişim: 05501785321 / fatma.celik68@hotmail.com. Evrak takip no: 51332045239.",
+    "entities": [
+      {
+        "value": "Hakan Polat",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "Fatma Çelik",
+        "label": "PERSON",
+        "start": 80,
+        "end": 91
+      },
+      {
+        "value": "97869568154",
+        "label": "ID",
+        "start": 109,
+        "end": 120
+      },
+      {
+        "value": "03.11.1992",
+        "label": "DATE_OF_BIRTH",
+        "start": 136,
+        "end": 146
+      },
+      {
+        "value": "Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya",
+        "label": "LOCATION",
+        "start": 217,
+        "end": 274
+      },
+      {
+        "value": "TR720006109879730911417075",
+        "label": "IBAN",
+        "start": 293,
+        "end": 319
+      },
+      {
+        "value": "05501785321",
+        "label": "PHONE",
+        "start": 358,
+        "end": 369
+      },
+      {
+        "value": "fatma.celik68@hotmail.com",
+        "label": "EMAIL",
+        "start": 372,
+        "end": 397
+      }
+    ]
+  },
+  {
+    "id": "real_02",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Serkan Aksoy ile çalışan Ceren Korkmaz (T.C. Kimlik No: 65879381254, Doğum Tarihi: 30.09.1998) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Mithatpaşa Caddesi No: 210 Konak/İzmir olup maaş ödemesi TR70 0006 1069 8716 8976 8469 78 hesabına yapılacaktır. Acil iletişim: 0(212) 639-70-28 / ceren.korkmaz39@gmail.com. Evrak takip no: 87300261165.",
+    "entities": [
+      {
+        "value": "Serkan Aksoy",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Ceren Korkmaz",
+        "label": "PERSON",
+        "start": 81,
+        "end": 94
+      },
+      {
+        "value": "65879381254",
+        "label": "ID",
+        "start": 112,
+        "end": 123
+      },
+      {
+        "value": "30.09.1998",
+        "label": "DATE_OF_BIRTH",
+        "start": 139,
+        "end": 149
+      },
+      {
+        "value": "Mithatpaşa Caddesi No: 210 Konak/İzmir",
+        "label": "LOCATION",
+        "start": 220,
+        "end": 258
+      },
+      {
+        "value": "TR70 0006 1069 8716 8976 8469 78",
+        "label": "IBAN",
+        "start": 277,
+        "end": 309
+      },
+      {
+        "value": "0(212) 639-70-28",
+        "label": "PHONE",
+        "start": 348,
+        "end": 364
+      },
+      {
+        "value": "ceren.korkmaz39@gmail.com",
+        "label": "EMAIL",
+        "start": 367,
+        "end": 392
+      }
+    ]
+  },
+  {
+    "id": "real_03",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Tuğba Keskin ile çalışan Serkan Aksoy (T.C. Kimlik No: 94368951982, Doğum Tarihi: 05.02.1982) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Mithatpaşa Caddesi No: 210 Konak/İzmir olup maaş ödemesi TR330006108876634400297875 hesabına yapılacaktır. Acil iletişim: 0(212) 524-68-22 / serkan.aksoy98@sirket.net. Evrak takip no: 94473972927.",
+    "entities": [
+      {
+        "value": "Tuğba Keskin",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Serkan Aksoy",
+        "label": "PERSON",
+        "start": 81,
+        "end": 93
+      },
+      {
+        "value": "94368951982",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "05.02.1982",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Mithatpaşa Caddesi No: 210 Konak/İzmir",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 257
+      },
+      {
+        "value": "TR330006108876634400297875",
+        "label": "IBAN",
+        "start": 276,
+        "end": 302
+      },
+      {
+        "value": "0(212) 524-68-22",
+        "label": "PHONE",
+        "start": 341,
+        "end": 357
+      },
+      {
+        "value": "serkan.aksoy98@sirket.net",
+        "label": "EMAIL",
+        "start": 360,
+        "end": 385
+      }
+    ]
+  },
+  {
+    "id": "real_04",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Tuğba Keskin ile çalışan Yusuf Şimşek (T.C. Kimlik No: 36714675920, Doğum Tarihi: 30.09.1998) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara olup maaş ödemesi TR420006107513627010798193 hesabına yapılacaktır. Acil iletişim: 0(212) 205-50-95 / yusuf.simsek98@sirket.net. Evrak takip no: 38325652049.",
+    "entities": [
+      {
+        "value": "Tuğba Keskin",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Yusuf Şimşek",
+        "label": "PERSON",
+        "start": 81,
+        "end": 93
+      },
+      {
+        "value": "36714675920",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "30.09.1998",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 263
+      },
+      {
+        "value": "TR420006107513627010798193",
+        "label": "IBAN",
+        "start": 282,
+        "end": 308
+      },
+      {
+        "value": "0(212) 205-50-95",
+        "label": "PHONE",
+        "start": 347,
+        "end": 363
+      },
+      {
+        "value": "yusuf.simsek98@sirket.net",
+        "label": "EMAIL",
+        "start": 366,
+        "end": 391
+      }
+    ]
+  },
+  {
+    "id": "real_05",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Deniz Yıldız ile çalışan Elif Arslan (T.C. Kimlik No: 39028051008, Doğum Tarihi: 05.02.1982) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa olup maaş ödemesi TR80 0006 1062 2948 6628 3601 61 hesabına yapılacaktır. Acil iletişim: 0531 953 54 92 / elif.arslan73@firma.org. Evrak takip no: 33065484431.",
+    "entities": [
+      {
+        "value": "Deniz Yıldız",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Elif Arslan",
+        "label": "PERSON",
+        "start": 81,
+        "end": 92
+      },
+      {
+        "value": "39028051008",
+        "label": "ID",
+        "start": 110,
+        "end": 121
+      },
+      {
+        "value": "05.02.1982",
+        "label": "DATE_OF_BIRTH",
+        "start": 137,
+        "end": 147
+      },
+      {
+        "value": "Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa",
+        "label": "LOCATION",
+        "start": 218,
+        "end": 272
+      },
+      {
+        "value": "TR80 0006 1062 2948 6628 3601 61",
+        "label": "IBAN",
+        "start": 291,
+        "end": 323
+      },
+      {
+        "value": "0531 953 54 92",
+        "label": "PHONE",
+        "start": 362,
+        "end": 376
+      },
+      {
+        "value": "elif.arslan73@firma.org",
+        "label": "EMAIL",
+        "start": 379,
+        "end": 402
+      }
+    ]
+  },
+  {
+    "id": "real_06",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Caner Bulut ile çalışan Oğuzhan Acar (T.C. Kimlik No: 46819782218, Doğum Tarihi: 16.06.1991) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir olup maaş ödemesi TR790006109318603208073702 hesabına yapılacaktır. Acil iletişim: 05423796478 / oguzhan.acar33@kurum.com.tr. Evrak takip no: 34535881323.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "Oğuzhan Acar",
+        "label": "PERSON",
+        "start": 80,
+        "end": 92
+      },
+      {
+        "value": "46819782218",
+        "label": "ID",
+        "start": 110,
+        "end": 121
+      },
+      {
+        "value": "16.06.1991",
+        "label": "DATE_OF_BIRTH",
+        "start": 137,
+        "end": 147
+      },
+      {
+        "value": "İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir",
+        "label": "LOCATION",
+        "start": 218,
+        "end": 277
+      },
+      {
+        "value": "TR790006109318603208073702",
+        "label": "IBAN",
+        "start": 296,
+        "end": 322
+      },
+      {
+        "value": "05423796478",
+        "label": "PHONE",
+        "start": 361,
+        "end": 372
+      },
+      {
+        "value": "oguzhan.acar33@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 375,
+        "end": 402
+      }
+    ]
+  },
+  {
+    "id": "real_07",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Deniz Yıldız ile çalışan Yusuf Şimşek (T.C. Kimlik No: 74861044992, Doğum Tarihi: 30.09.1998) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir olup maaş ödemesi TR900006108771884133017568 hesabına yapılacaktır. Acil iletişim: 05478038378 / yusuf.simsek81@hastane.gov.tr. Evrak takip no: 48648196175.",
+    "entities": [
+      {
+        "value": "Deniz Yıldız",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Yusuf Şimşek",
+        "label": "PERSON",
+        "start": 81,
+        "end": 93
+      },
+      {
+        "value": "74861044992",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "30.09.1998",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 265
+      },
+      {
+        "value": "TR900006108771884133017568",
+        "label": "IBAN",
+        "start": 284,
+        "end": 310
+      },
+      {
+        "value": "05478038378",
+        "label": "PHONE",
+        "start": 349,
+        "end": 360
+      },
+      {
+        "value": "yusuf.simsek81@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 363,
+        "end": 392
+      }
+    ]
+  },
+  {
+    "id": "real_08",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Oğuzhan Acar ile çalışan Merve Kılıç (T.C. Kimlik No: 59996713166, Doğum Tarihi: 05.02.1982) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir olup maaş ödemesi TR63 0006 1041 6210 5218 5491 45 hesabına yapılacaktır. Acil iletişim: 0535 367 42 18 / merve.kilic97@hastane.gov.tr. Evrak takip no: 65227515295.",
+    "entities": [
+      {
+        "value": "Oğuzhan Acar",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Merve Kılıç",
+        "label": "PERSON",
+        "start": 81,
+        "end": 92
+      },
+      {
+        "value": "59996713166",
+        "label": "ID",
+        "start": 110,
+        "end": 121
+      },
+      {
+        "value": "05.02.1982",
+        "label": "DATE_OF_BIRTH",
+        "start": 137,
+        "end": 147
+      },
+      {
+        "value": "Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir",
+        "label": "LOCATION",
+        "start": 218,
+        "end": 264
+      },
+      {
+        "value": "TR63 0006 1041 6210 5218 5491 45",
+        "label": "IBAN",
+        "start": 283,
+        "end": 315
+      },
+      {
+        "value": "0535 367 42 18",
+        "label": "PHONE",
+        "start": 354,
+        "end": 368
+      },
+      {
+        "value": "merve.kilic97@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 371,
+        "end": 399
+      }
+    ]
+  },
+  {
+    "id": "real_09",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Yusuf Şimşek ile çalışan Tolga Erdem (T.C. Kimlik No: 16424953778, Doğum Tarihi: 22.12.1990) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Ziyapaşa Bulvarı No: 19 Seyhan/Adana olup maaş ödemesi TR48 0006 1097 6158 4645 0604 54 hesabına yapılacaktır. Acil iletişim: +90 554 526 50 84 / tolga.erdem89@gmail.com. Evrak takip no: 21500883581.",
+    "entities": [
+      {
+        "value": "Yusuf Şimşek",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Tolga Erdem",
+        "label": "PERSON",
+        "start": 81,
+        "end": 92
+      },
+      {
+        "value": "16424953778",
+        "label": "ID",
+        "start": 110,
+        "end": 121
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 137,
+        "end": 147
+      },
+      {
+        "value": "Ziyapaşa Bulvarı No: 19 Seyhan/Adana",
+        "label": "LOCATION",
+        "start": 218,
+        "end": 254
+      },
+      {
+        "value": "TR48 0006 1097 6158 4645 0604 54",
+        "label": "IBAN",
+        "start": 273,
+        "end": 305
+      },
+      {
+        "value": "+90 554 526 50 84",
+        "label": "PHONE",
+        "start": 344,
+        "end": 361
+      },
+      {
+        "value": "tolga.erdem89@gmail.com",
+        "label": "EMAIL",
+        "start": 364,
+        "end": 387
+      }
+    ]
+  },
+  {
+    "id": "real_10",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Caner Bulut ile çalışan Mustafa Şahin (T.C. Kimlik No: 69012162434, Doğum Tarihi: 08.04.1984) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul olup maaş ödemesi TR520006109256663632280886 hesabına yapılacaktır. Acil iletişim: 0538 905 28 39 / mustafa.sahin32@hastane.gov.tr. Evrak takip no: 19727014215.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "Mustafa Şahin",
+        "label": "PERSON",
+        "start": 80,
+        "end": 93
+      },
+      {
+        "value": "69012162434",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "08.04.1984",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 267
+      },
+      {
+        "value": "TR520006109256663632280886",
+        "label": "IBAN",
+        "start": 286,
+        "end": 312
+      },
+      {
+        "value": "0538 905 28 39",
+        "label": "PHONE",
+        "start": 351,
+        "end": 365
+      },
+      {
+        "value": "mustafa.sahin32@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 368,
+        "end": 398
+      }
+    ]
+  },
+  {
+    "id": "real_11",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Onur Karaca ile çalışan Ceren Korkmaz (T.C. Kimlik No: 94559760072, Doğum Tarihi: 22.12.1990) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Barbaros Bulvarı No: 34 Beşiktaş/İstanbul olup maaş ödemesi TR560006100037038265384535 hesabına yapılacaktır. Acil iletişim: 0541 570 91 68 / ceren.korkmaz55@hastane.gov.tr. Evrak takip no: 71503400865.",
+    "entities": [
+      {
+        "value": "Onur Karaca",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "Ceren Korkmaz",
+        "label": "PERSON",
+        "start": 80,
+        "end": 93
+      },
+      {
+        "value": "94559760072",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Barbaros Bulvarı No: 34 Beşiktaş/İstanbul",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 260
+      },
+      {
+        "value": "TR560006100037038265384535",
+        "label": "IBAN",
+        "start": 279,
+        "end": 305
+      },
+      {
+        "value": "0541 570 91 68",
+        "label": "PHONE",
+        "start": 344,
+        "end": 358
+      },
+      {
+        "value": "ceren.korkmaz55@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 361,
+        "end": 391
+      }
+    ]
+  },
+  {
+    "id": "real_12",
+    "category": "IK_Sozlesme",
+    "text": "BELİRSİZ SÜRELİ İŞ SÖZLEŞMESİ ÖZETİ: İşveren temsilcisi Zeynep Aydın ile çalışan Kadir Öztürk (T.C. Kimlik No: 25013596012, Doğum Tarihi: 22.12.1990) arasında 01.03.2026 tarihinde akdedilmiştir. Çalışanın ikamet adresi Barbaros Bulvarı No: 34 Beşiktaş/İstanbul olup maaş ödemesi TR930006102108394906688281 hesabına yapılacaktır. Acil iletişim: 05537069434 / kadir.ozturk55@hotmail.com. Evrak takip no: 73532650259.",
+    "entities": [
+      {
+        "value": "Zeynep Aydın",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "Kadir Öztürk",
+        "label": "PERSON",
+        "start": 81,
+        "end": 93
+      },
+      {
+        "value": "25013596012",
+        "label": "ID",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 138,
+        "end": 148
+      },
+      {
+        "value": "Barbaros Bulvarı No: 34 Beşiktaş/İstanbul",
+        "label": "LOCATION",
+        "start": 219,
+        "end": 260
+      },
+      {
+        "value": "TR930006102108394906688281",
+        "label": "IBAN",
+        "start": 279,
+        "end": 305
+      },
+      {
+        "value": "05537069434",
+        "label": "PHONE",
+        "start": 344,
+        "end": 355
+      },
+      {
+        "value": "kadir.ozturk55@hotmail.com",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 384
+      }
+    ]
+  },
+  {
+    "id": "real_13",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Pınar Yavuz, 4976 5828 0258 2204 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR85 0006 1018 0515 4382 9932 15 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR94 0006 1071 1649 4157 7188 35 ve geçersiz terminal kodu 4795 1117 4432 5686 dikkate alınmamalıdır.) Bilgilendirme: pinar.yavuz81@kurum.com.tr veya 0(212) 556-54-62.",
+    "entities": [
+      {
+        "value": "Pınar Yavuz",
+        "label": "PERSON",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "4976 5828 0258 2204",
+        "label": "CREDIT_CARD",
+        "start": 72,
+        "end": 91
+      },
+      {
+        "value": "TR85 0006 1018 0515 4382 9932 15",
+        "label": "IBAN",
+        "start": 144,
+        "end": 176
+      },
+      {
+        "value": "pinar.yavuz81@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 384
+      },
+      {
+        "value": "0(212) 556-54-62",
+        "label": "PHONE",
+        "start": 390,
+        "end": 406
+      }
+    ]
+  },
+  {
+    "id": "real_14",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 4792 6451 5474 2841 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR93 0006 1035 2814 4976 6085 65 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR69 0006 1017 8836 5506 2048 42 ve geçersiz terminal kodu 4599 6775 0031 4500 dikkate alınmamalıdır.) Bilgilendirme: emre.ozdemir36@firma.org veya 0(212) 359-52-38.",
+    "entities": [
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "value": "4792 6451 5474 2841",
+        "label": "CREDIT_CARD",
+        "start": 73,
+        "end": 92
+      },
+      {
+        "value": "TR93 0006 1035 2814 4976 6085 65",
+        "label": "IBAN",
+        "start": 145,
+        "end": 177
+      },
+      {
+        "value": "emre.ozdemir36@firma.org",
+        "label": "EMAIL",
+        "start": 359,
+        "end": 383
+      },
+      {
+        "value": "0(212) 359-52-38",
+        "label": "PHONE",
+        "start": 389,
+        "end": 405
+      }
+    ]
+  },
+  {
+    "id": "real_15",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 4419 6898 2104 6023 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR10 0006 1088 3755 5597 4754 07 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR91 0006 1020 7547 3548 6439 06 ve geçersiz terminal kodu 4188 4791 8895 7552 dikkate alınmamalıdır.) Bilgilendirme: emre.ozdemir56@hotmail.com veya 0(212) 674-40-36.",
+    "entities": [
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "value": "4419 6898 2104 6023",
+        "label": "CREDIT_CARD",
+        "start": 73,
+        "end": 92
+      },
+      {
+        "value": "TR10 0006 1088 3755 5597 4754 07",
+        "label": "IBAN",
+        "start": 145,
+        "end": 177
+      },
+      {
+        "value": "emre.ozdemir56@hotmail.com",
+        "label": "EMAIL",
+        "start": 359,
+        "end": 385
+      },
+      {
+        "value": "0(212) 674-40-36",
+        "label": "PHONE",
+        "start": 391,
+        "end": 407
+      }
+    ]
+  },
+  {
+    "id": "real_16",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Caner Bulut, 4834 7285 5689 8328 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR43 0006 1098 2229 0044 2248 52 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR85 0006 1072 2022 6978 0438 58 ve geçersiz terminal kodu 4176 2528 0700 1597 dikkate alınmamalıdır.) Bilgilendirme: caner.bulut99@kurum.com.tr veya 0(212) 446-38-94.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "4834 7285 5689 8328",
+        "label": "CREDIT_CARD",
+        "start": 72,
+        "end": 91
+      },
+      {
+        "value": "TR43 0006 1098 2229 0044 2248 52",
+        "label": "IBAN",
+        "start": 144,
+        "end": 176
+      },
+      {
+        "value": "caner.bulut99@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 384
+      },
+      {
+        "value": "0(212) 446-38-94",
+        "label": "PHONE",
+        "start": 390,
+        "end": 406
+      }
+    ]
+  },
+  {
+    "id": "real_17",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Emre Özdemir, 5286 6753 4789 7137 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR69 0006 1031 1592 1236 3608 24 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR93 0006 1045 6078 7457 2128 35 ve geçersiz terminal kodu 4769 9085 4177 5886 dikkate alınmamalıdır.) Bilgilendirme: emre.ozdemir77@gmail.com veya 0(212) 788-68-88.",
+    "entities": [
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "value": "5286 6753 4789 7137",
+        "label": "CREDIT_CARD",
+        "start": 73,
+        "end": 92
+      },
+      {
+        "value": "TR69 0006 1031 1592 1236 3608 24",
+        "label": "IBAN",
+        "start": 145,
+        "end": 177
+      },
+      {
+        "value": "emre.ozdemir77@gmail.com",
+        "label": "EMAIL",
+        "start": 359,
+        "end": 383
+      },
+      {
+        "value": "0(212) 788-68-88",
+        "label": "PHONE",
+        "start": 389,
+        "end": 405
+      }
+    ]
+  },
+  {
+    "id": "real_18",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Esra Tekin, 4252 0161 2840 0192 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR29 0006 1081 5247 3573 6385 60 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR19 0006 1073 9273 1979 6780 73 ve geçersiz terminal kodu 4608 7243 8546 9055 dikkate alınmamalıdır.) Bilgilendirme: esra.tekin87@hastane.gov.tr veya 0(212) 615-24-23.",
+    "entities": [
+      {
+        "value": "Esra Tekin",
+        "label": "PERSON",
+        "start": 59,
+        "end": 69
+      },
+      {
+        "value": "4252 0161 2840 0192",
+        "label": "CREDIT_CARD",
+        "start": 71,
+        "end": 90
+      },
+      {
+        "value": "TR29 0006 1081 5247 3573 6385 60",
+        "label": "IBAN",
+        "start": 143,
+        "end": 175
+      },
+      {
+        "value": "esra.tekin87@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 357,
+        "end": 384
+      },
+      {
+        "value": "0(212) 615-24-23",
+        "label": "PHONE",
+        "start": 390,
+        "end": 406
+      }
+    ]
+  },
+  {
+    "id": "real_19",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Gökhan Kurt, 4330 4284 5142 0380 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR89 0006 1017 8057 8037 0412 14 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR01 0006 1030 4907 4182 8898 37 ve geçersiz terminal kodu 4085 3867 1300 6686 dikkate alınmamalıdır.) Bilgilendirme: gokhan.kurt21@firma.org veya +90 537 268 81 35.",
+    "entities": [
+      {
+        "value": "Gökhan Kurt",
+        "label": "PERSON",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "4330 4284 5142 0380",
+        "label": "CREDIT_CARD",
+        "start": 72,
+        "end": 91
+      },
+      {
+        "value": "TR89 0006 1017 8057 8037 0412 14",
+        "label": "IBAN",
+        "start": 144,
+        "end": 176
+      },
+      {
+        "value": "gokhan.kurt21@firma.org",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 381
+      },
+      {
+        "value": "+90 537 268 81 35",
+        "label": "PHONE",
+        "start": 387,
+        "end": 404
+      }
+    ]
+  },
+  {
+    "id": "real_20",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Yusuf Şimşek, 4051 2983 7252 7812 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR37 0006 1020 6176 9585 1904 31 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR85 0006 1063 4999 2480 0527 91 ve geçersiz terminal kodu 4372 9871 1209 8422 dikkate alınmamalıdır.) Bilgilendirme: yusuf.simsek62@kurum.com.tr veya 0(212) 298-39-51.",
+    "entities": [
+      {
+        "value": "Yusuf Şimşek",
+        "label": "PERSON",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "value": "4051 2983 7252 7812",
+        "label": "CREDIT_CARD",
+        "start": 73,
+        "end": 92
+      },
+      {
+        "value": "TR37 0006 1020 6176 9585 1904 31",
+        "label": "IBAN",
+        "start": 145,
+        "end": 177
+      },
+      {
+        "value": "yusuf.simsek62@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 359,
+        "end": 386
+      },
+      {
+        "value": "0(212) 298-39-51",
+        "label": "PHONE",
+        "start": 392,
+        "end": 408
+      }
+    ]
+  },
+  {
+    "id": "real_21",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Gamze Aslan, 4647 7447 9674 5218 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR02 0006 1098 0334 6352 1362 95 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR11 0006 1086 3984 8864 5732 84 ve geçersiz terminal kodu 4093 4269 2767 0941 dikkate alınmamalıdır.) Bilgilendirme: gamze.aslan14@hastane.gov.tr veya 0(212) 718-54-54.",
+    "entities": [
+      {
+        "value": "Gamze Aslan",
+        "label": "PERSON",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "4647 7447 9674 5218",
+        "label": "CREDIT_CARD",
+        "start": 72,
+        "end": 91
+      },
+      {
+        "value": "TR02 0006 1098 0334 6352 1362 95",
+        "label": "IBAN",
+        "start": 144,
+        "end": 176
+      },
+      {
+        "value": "gamze.aslan14@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 386
+      },
+      {
+        "value": "0(212) 718-54-54",
+        "label": "PHONE",
+        "start": 392,
+        "end": 408
+      }
+    ]
+  },
+  {
+    "id": "real_22",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Caner Bulut, 4068 6695 3896 5016 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR47 0006 1033 2796 7268 3508 11 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR92 0006 1013 6179 5816 3540 11 ve geçersiz terminal kodu 4527 6113 8759 2117 dikkate alınmamalıdır.) Bilgilendirme: caner.bulut54@hotmail.com veya 0(212) 633-18-66.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 59,
+        "end": 70
+      },
+      {
+        "value": "4068 6695 3896 5016",
+        "label": "CREDIT_CARD",
+        "start": 72,
+        "end": 91
+      },
+      {
+        "value": "TR47 0006 1033 2796 7268 3508 11",
+        "label": "IBAN",
+        "start": 144,
+        "end": 176
+      },
+      {
+        "value": "caner.bulut54@hotmail.com",
+        "label": "EMAIL",
+        "start": 358,
+        "end": 383
+      },
+      {
+        "value": "0(212) 633-18-66",
+        "label": "PHONE",
+        "start": 389,
+        "end": 405
+      }
+    ]
+  },
+  {
+    "id": "real_23",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Ayşe Kaya, 5751 0626 1488 3619 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR20 0006 1052 0299 4461 3516 19 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR05 0006 1094 5699 4398 2864 08 ve geçersiz terminal kodu 4948 7464 3972 5843 dikkate alınmamalıdır.) Bilgilendirme: ayse.kaya43@kurum.com.tr veya 0(212) 325-94-53.",
+    "entities": [
+      {
+        "value": "Ayşe Kaya",
+        "label": "PERSON",
+        "start": 59,
+        "end": 68
+      },
+      {
+        "value": "5751 0626 1488 3619",
+        "label": "CREDIT_CARD",
+        "start": 70,
+        "end": 89
+      },
+      {
+        "value": "TR20 0006 1052 0299 4461 3516 19",
+        "label": "IBAN",
+        "start": 142,
+        "end": 174
+      },
+      {
+        "value": "ayse.kaya43@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 356,
+        "end": 380
+      },
+      {
+        "value": "0(212) 325-94-53",
+        "label": "PHONE",
+        "start": 386,
+        "end": 402
+      }
+    ]
+  },
+  {
+    "id": "real_24",
+    "category": "Finans_Odeme",
+    "text": "Ödeme İtiraz Formu — İşlem Tarihi: 18.11.2026. Kart hamili Kadir Öztürk, 5979 6156 7959 6503 numaralı kartından yapılan 4.250 TL tutarlı çekimin TR33 0006 1056 5470 5670 9048 80 hesabına iadesini talep etmektedir. (Not: eski hatalı referans TR85 0006 1015 6464 4033 0132 05 ve geçersiz terminal kodu 4987 1988 9042 1631 dikkate alınmamalıdır.) Bilgilendirme: kadir.ozturk24@sirket.net veya 0(212) 493-62-57.",
+    "entities": [
+      {
+        "value": "Kadir Öztürk",
+        "label": "PERSON",
+        "start": 59,
+        "end": 71
+      },
+      {
+        "value": "5979 6156 7959 6503",
+        "label": "CREDIT_CARD",
+        "start": 73,
+        "end": 92
+      },
+      {
+        "value": "TR33 0006 1056 5470 5670 9048 80",
+        "label": "IBAN",
+        "start": 145,
+        "end": 177
+      },
+      {
+        "value": "kadir.ozturk24@sirket.net",
+        "label": "EMAIL",
+        "start": 359,
+        "end": 384
+      },
+      {
+        "value": "0(212) 493-62-57",
+        "label": "PHONE",
+        "start": 390,
+        "end": 406
+      }
+    ]
+  },
+  {
+    "id": "real_25",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Emre Özdemir (TC: 16565382758, D.T.: 08.04.1984), Dr. Tuğba Keskin tarafından değerlendirilmiştir. Hasta yakını iletişim: +90 549 506 16 18. Ev adresi: Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir. Protokol no: 14857814841.",
+    "entities": [
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 55,
+        "end": 67
+      },
+      {
+        "value": "16565382758",
+        "label": "ID",
+        "start": 73,
+        "end": 84
+      },
+      {
+        "value": "08.04.1984",
+        "label": "DATE_OF_BIRTH",
+        "start": 92,
+        "end": 102
+      },
+      {
+        "value": "Tuğba Keskin",
+        "label": "PERSON",
+        "start": 109,
+        "end": 121
+      },
+      {
+        "value": "+90 549 506 16 18",
+        "label": "PHONE",
+        "start": 177,
+        "end": 194
+      },
+      {
+        "value": "Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir",
+        "label": "LOCATION",
+        "start": 207,
+        "end": 253
+      }
+    ]
+  },
+  {
+    "id": "real_26",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Tolga Erdem (TC: 36768030744, D.T.: 19.08.1995), Dr. Fatma Çelik tarafından değerlendirilmiştir. Hasta yakını iletişim: 0(212) 231-23-34. Ev adresi: Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa. Protokol no: 72034275595.",
+    "entities": [
+      {
+        "value": "Tolga Erdem",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "36768030744",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "19.08.1995",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Fatma Çelik",
+        "label": "PERSON",
+        "start": 108,
+        "end": 119
+      },
+      {
+        "value": "0(212) 231-23-34",
+        "label": "PHONE",
+        "start": 175,
+        "end": 191
+      },
+      {
+        "value": "Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa",
+        "label": "LOCATION",
+        "start": 204,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "id": "real_27",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Selin Koç (TC: 21134706644, D.T.: 22.12.1990), Dr. Gökhan Kurt tarafından değerlendirilmiştir. Hasta yakını iletişim: +90 537 299 53 42. Ev adresi: Ziyapaşa Bulvarı No: 19 Seyhan/Adana. Protokol no: 88492496663.",
+    "entities": [
+      {
+        "value": "Selin Koç",
+        "label": "PERSON",
+        "start": 55,
+        "end": 64
+      },
+      {
+        "value": "21134706644",
+        "label": "ID",
+        "start": 70,
+        "end": 81
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 89,
+        "end": 99
+      },
+      {
+        "value": "Gökhan Kurt",
+        "label": "PERSON",
+        "start": 106,
+        "end": 117
+      },
+      {
+        "value": "+90 537 299 53 42",
+        "label": "PHONE",
+        "start": 173,
+        "end": 190
+      },
+      {
+        "value": "Ziyapaşa Bulvarı No: 19 Seyhan/Adana",
+        "label": "LOCATION",
+        "start": 203,
+        "end": 239
+      }
+    ]
+  },
+  {
+    "id": "real_28",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Selin Koç (TC: 33292502242, D.T.: 27.01.1979), Dr. Gamze Aslan tarafından değerlendirilmiştir. Hasta yakını iletişim: 0547 358 97 25. Ev adresi: Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya. Protokol no: 39364592327.",
+    "entities": [
+      {
+        "value": "Selin Koç",
+        "label": "PERSON",
+        "start": 55,
+        "end": 64
+      },
+      {
+        "value": "33292502242",
+        "label": "ID",
+        "start": 70,
+        "end": 81
+      },
+      {
+        "value": "27.01.1979",
+        "label": "DATE_OF_BIRTH",
+        "start": 89,
+        "end": 99
+      },
+      {
+        "value": "Gamze Aslan",
+        "label": "PERSON",
+        "start": 106,
+        "end": 117
+      },
+      {
+        "value": "0547 358 97 25",
+        "label": "PHONE",
+        "start": 173,
+        "end": 187
+      },
+      {
+        "value": "Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya",
+        "label": "LOCATION",
+        "start": 200,
+        "end": 257
+      }
+    ]
+  },
+  {
+    "id": "real_29",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Merve Kılıç (TC: 91660568832, D.T.: 05.02.1982), Dr. Gamze Aslan tarafından değerlendirilmiştir. Hasta yakını iletişim: 05385656023. Ev adresi: İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir. Protokol no: 71964241229.",
+    "entities": [
+      {
+        "value": "Merve Kılıç",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "91660568832",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "05.02.1982",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Gamze Aslan",
+        "label": "PERSON",
+        "start": 108,
+        "end": 119
+      },
+      {
+        "value": "05385656023",
+        "label": "PHONE",
+        "start": 175,
+        "end": 186
+      },
+      {
+        "value": "İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir",
+        "label": "LOCATION",
+        "start": 199,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "id": "real_30",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Deniz Yıldız (TC: 55008303622, D.T.: 27.01.1979), Dr. Hakan Polat tarafından değerlendirilmiştir. Hasta yakını iletişim: 0532 398 65 21. Ev adresi: Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul. Protokol no: 57696292197.",
+    "entities": [
+      {
+        "value": "Deniz Yıldız",
+        "label": "PERSON",
+        "start": 55,
+        "end": 67
+      },
+      {
+        "value": "55008303622",
+        "label": "ID",
+        "start": 73,
+        "end": 84
+      },
+      {
+        "value": "27.01.1979",
+        "label": "DATE_OF_BIRTH",
+        "start": 92,
+        "end": 102
+      },
+      {
+        "value": "Hakan Polat",
+        "label": "PERSON",
+        "start": 109,
+        "end": 120
+      },
+      {
+        "value": "0532 398 65 21",
+        "label": "PHONE",
+        "start": 176,
+        "end": 190
+      },
+      {
+        "value": "Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul",
+        "label": "LOCATION",
+        "start": 203,
+        "end": 251
+      }
+    ]
+  },
+  {
+    "id": "real_31",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Caner Bulut (TC: 75487576560, D.T.: 05.02.1982), Dr. Onur Karaca tarafından değerlendirilmiştir. Hasta yakını iletişim: 05458066417. Ev adresi: Ziyapaşa Bulvarı No: 19 Seyhan/Adana. Protokol no: 99509189911.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "75487576560",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "05.02.1982",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Onur Karaca",
+        "label": "PERSON",
+        "start": 108,
+        "end": 119
+      },
+      {
+        "value": "05458066417",
+        "label": "PHONE",
+        "start": 175,
+        "end": 186
+      },
+      {
+        "value": "Ziyapaşa Bulvarı No: 19 Seyhan/Adana",
+        "label": "LOCATION",
+        "start": 199,
+        "end": 235
+      }
+    ]
+  },
+  {
+    "id": "real_32",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Caner Bulut (TC: 78211517754, D.T.: 03.11.1992), Dr. Selin Koç tarafından değerlendirilmiştir. Hasta yakını iletişim: 05349889470. Ev adresi: Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul. Protokol no: 24546226855.",
+    "entities": [
+      {
+        "value": "Caner Bulut",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "78211517754",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "03.11.1992",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Selin Koç",
+        "label": "PERSON",
+        "start": 108,
+        "end": 117
+      },
+      {
+        "value": "05349889470",
+        "label": "PHONE",
+        "start": 173,
+        "end": 184
+      },
+      {
+        "value": "Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul",
+        "label": "LOCATION",
+        "start": 197,
+        "end": 245
+      }
+    ]
+  },
+  {
+    "id": "real_33",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Fatma Çelik (TC: 74027389684, D.T.: 19.08.1995), Dr. Elif Arslan tarafından değerlendirilmiştir. Hasta yakını iletişim: 05412766092. Ev adresi: Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa. Protokol no: 35130547515.",
+    "entities": [
+      {
+        "value": "Fatma Çelik",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "74027389684",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "19.08.1995",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Elif Arslan",
+        "label": "PERSON",
+        "start": 108,
+        "end": 119
+      },
+      {
+        "value": "05412766092",
+        "label": "PHONE",
+        "start": 175,
+        "end": 186
+      },
+      {
+        "value": "Nilüfer Caddesi Çamlık Sitesi B Blok D:9 Nilüfer/Bursa",
+        "label": "LOCATION",
+        "start": 199,
+        "end": 253
+      }
+    ]
+  },
+  {
+    "id": "real_34",
+    "category": "Saglik_Epikriz",
+    "text": "HASTA EPİKRİZ RAPORU: Muayene tarihi 12.10.2026. Hasta Tolga Erdem (TC: 56672273716, D.T.: 11.07.1975), Dr. Seda Özkan tarafından değerlendirilmiştir. Hasta yakını iletişim: +90 542 969 57 37. Ev adresi: Barbaros Bulvarı No: 34 Beşiktaş/İstanbul. Protokol no: 68380835989.",
+    "entities": [
+      {
+        "value": "Tolga Erdem",
+        "label": "PERSON",
+        "start": 55,
+        "end": 66
+      },
+      {
+        "value": "56672273716",
+        "label": "ID",
+        "start": 72,
+        "end": 83
+      },
+      {
+        "value": "11.07.1975",
+        "label": "DATE_OF_BIRTH",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "value": "Seda Özkan",
+        "label": "PERSON",
+        "start": 108,
+        "end": 118
+      },
+      {
+        "value": "+90 542 969 57 37",
+        "label": "PHONE",
+        "start": 174,
+        "end": 191
+      },
+      {
+        "value": "Barbaros Bulvarı No: 34 Beşiktaş/İstanbul",
+        "label": "LOCATION",
+        "start": 204,
+        "end": 245
+      }
+    ]
+  },
+  {
+    "id": "real_35",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Mehmet Demir bugun aradi kargo yanlis gitmis yeni adres olarak Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul bilgisini verdi dogum tarihi 08.04.1984 teyit edildi geri donus icin 05397376269 yada mehmet.demir98@gmail.com uzerinden ulasilacak siparis no 85511578393",
+    "entities": [
+      {
+        "value": "Mehmet Demir",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Bağdat Caddesi No: 142 Daire: 6 Kadıköy/İstanbul",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 125
+      },
+      {
+        "value": "08.04.1984",
+        "label": "DATE_OF_BIRTH",
+        "start": 155,
+        "end": 165
+      },
+      {
+        "value": "05397376269",
+        "label": "PHONE",
+        "start": 195,
+        "end": 206
+      },
+      {
+        "value": "mehmet.demir98@gmail.com",
+        "label": "EMAIL",
+        "start": 212,
+        "end": 236
+      }
+    ]
+  },
+  {
+    "id": "real_36",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Serkan Aksoy bugun aradi kargo yanlis gitmis yeni adres olarak Ziyapaşa Bulvarı No: 19 Seyhan/Adana bilgisini verdi dogum tarihi 22.12.1990 teyit edildi geri donus icin +90 543 862 50 63 yada serkan.aksoy41@kurum.com.tr uzerinden ulasilacak siparis no 44560250445",
+    "entities": [
+      {
+        "value": "Serkan Aksoy",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Ziyapaşa Bulvarı No: 19 Seyhan/Adana",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 113
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 143,
+        "end": 153
+      },
+      {
+        "value": "+90 543 862 50 63",
+        "label": "PHONE",
+        "start": 183,
+        "end": 200
+      },
+      {
+        "value": "serkan.aksoy41@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 206,
+        "end": 233
+      }
+    ]
+  },
+  {
+    "id": "real_37",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Büşra Yalçın bugun aradi kargo yanlis gitmis yeni adres olarak Mithatpaşa Caddesi No: 210 Konak/İzmir bilgisini verdi dogum tarihi 03.11.1992 teyit edildi geri donus icin 0(212) 331-44-44 yada busra.yalcin11@hotmail.com uzerinden ulasilacak siparis no 66420689035",
+    "entities": [
+      {
+        "value": "Büşra Yalçın",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Mithatpaşa Caddesi No: 210 Konak/İzmir",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 115
+      },
+      {
+        "value": "03.11.1992",
+        "label": "DATE_OF_BIRTH",
+        "start": 145,
+        "end": 155
+      },
+      {
+        "value": "0(212) 331-44-44",
+        "label": "PHONE",
+        "start": 185,
+        "end": 201
+      },
+      {
+        "value": "busra.yalcin11@hotmail.com",
+        "label": "EMAIL",
+        "start": 207,
+        "end": 233
+      }
+    ]
+  },
+  {
+    "id": "real_38",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: tolga erdem bugun aradi kargo yanlis gitmis yeni adres olarak Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara bilgisini verdi dogum tarihi 30.09.1998 teyit edildi geri donus icin 0530 856 81 10 yada tolga.erdem12@hastane.gov.tr uzerinden ulasilacak siparis no 13667593359",
+    "entities": [
+      {
+        "value": "tolga erdem",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 120
+      },
+      {
+        "value": "30.09.1998",
+        "label": "DATE_OF_BIRTH",
+        "start": 150,
+        "end": 160
+      },
+      {
+        "value": "0530 856 81 10",
+        "label": "PHONE",
+        "start": 190,
+        "end": 204
+      },
+      {
+        "value": "tolga.erdem12@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 210,
+        "end": 238
+      }
+    ]
+  },
+  {
+    "id": "real_39",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Tolga Erdem bugun aradi kargo yanlis gitmis yeni adres olarak Mithatpaşa Caddesi No: 210 Konak/İzmir bilgisini verdi dogum tarihi 03.11.1992 teyit edildi geri donus icin 0534 604 35 38 yada tolga.erdem63@sirket.net uzerinden ulasilacak siparis no 25102083967",
+    "entities": [
+      {
+        "value": "Tolga Erdem",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "Mithatpaşa Caddesi No: 210 Konak/İzmir",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 114
+      },
+      {
+        "value": "03.11.1992",
+        "label": "DATE_OF_BIRTH",
+        "start": 144,
+        "end": 154
+      },
+      {
+        "value": "0534 604 35 38",
+        "label": "PHONE",
+        "start": 184,
+        "end": 198
+      },
+      {
+        "value": "tolga.erdem63@sirket.net",
+        "label": "EMAIL",
+        "start": 204,
+        "end": 228
+      }
+    ]
+  },
+  {
+    "id": "real_40",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: gökhan kurt bugun aradi kargo yanlis gitmis yeni adres olarak Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya bilgisini verdi dogum tarihi 30.09.1998 teyit edildi geri donus icin 05311504910 yada gokhan.kurt31@firma.org uzerinden ulasilacak siparis no 26783011829",
+    "entities": [
+      {
+        "value": "gökhan kurt",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "Cumhuriyet Mahallesi 1420. Sokak No: 12 Muratpaşa/Antalya",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 133
+      },
+      {
+        "value": "30.09.1998",
+        "label": "DATE_OF_BIRTH",
+        "start": 163,
+        "end": 173
+      },
+      {
+        "value": "05311504910",
+        "label": "PHONE",
+        "start": 203,
+        "end": 214
+      },
+      {
+        "value": "gokhan.kurt31@firma.org",
+        "label": "EMAIL",
+        "start": 220,
+        "end": 243
+      }
+    ]
+  },
+  {
+    "id": "real_41",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: deniz yıldız bugun aradi kargo yanlis gitmis yeni adres olarak Tunalı Hilmi Caddesi No: 63/4 Kavaklıdere/Ankara bilgisini verdi dogum tarihi 16.06.1991 teyit edildi geri donus icin 0(212) 353-87-67 yada deniz.yildiz12@kurum.com.tr uzerinden ulasilacak siparis no 38846003283",
+    "entities": [
+      {
+        "value": "deniz yıldız",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Tunalı Hilmi Caddesi No: 63/4 Kavaklıdere/Ankara",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 125
+      },
+      {
+        "value": "16.06.1991",
+        "label": "DATE_OF_BIRTH",
+        "start": 155,
+        "end": 165
+      },
+      {
+        "value": "0(212) 353-87-67",
+        "label": "PHONE",
+        "start": 195,
+        "end": 211
+      },
+      {
+        "value": "deniz.yildiz12@kurum.com.tr",
+        "label": "EMAIL",
+        "start": 217,
+        "end": 244
+      }
+    ]
+  },
+  {
+    "id": "real_42",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Serkan Aksoy bugun aradi kargo yanlis gitmis yeni adres olarak Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara bilgisini verdi dogum tarihi 27.01.1979 teyit edildi geri donus icin 0536 708 75 18 yada serkan.aksoy57@hastane.gov.tr uzerinden ulasilacak siparis no 24919132721",
+    "entities": [
+      {
+        "value": "Serkan Aksoy",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Atatürk Bulvarı No: 88 Kat: 3 Çankaya/Ankara",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 121
+      },
+      {
+        "value": "27.01.1979",
+        "label": "DATE_OF_BIRTH",
+        "start": 151,
+        "end": 161
+      },
+      {
+        "value": "0536 708 75 18",
+        "label": "PHONE",
+        "start": 191,
+        "end": 205
+      },
+      {
+        "value": "serkan.aksoy57@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 211,
+        "end": 240
+      }
+    ]
+  },
+  {
+    "id": "real_43",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Deniz Yıldız bugun aradi kargo yanlis gitmis yeni adres olarak Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir bilgisini verdi dogum tarihi 22.12.1990 teyit edildi geri donus icin 0(212) 537-22-60 yada deniz.yildiz63@hastane.gov.tr uzerinden ulasilacak siparis no 83629984785",
+    "entities": [
+      {
+        "value": "Deniz Yıldız",
+        "label": "PERSON",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "value": "Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir",
+        "label": "LOCATION",
+        "start": 77,
+        "end": 123
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 153,
+        "end": 163
+      },
+      {
+        "value": "0(212) 537-22-60",
+        "label": "PHONE",
+        "start": 193,
+        "end": 209
+      },
+      {
+        "value": "deniz.yildiz63@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 215,
+        "end": 244
+      }
+    ]
+  },
+  {
+    "id": "real_44",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: burak doğan bugun aradi kargo yanlis gitmis yeni adres olarak Ziyapaşa Bulvarı No: 19 Seyhan/Adana bilgisini verdi dogum tarihi 27.01.1979 teyit edildi geri donus icin +90 544 800 97 30 yada burak.dogan83@gmail.com uzerinden ulasilacak siparis no 18079648789",
+    "entities": [
+      {
+        "value": "burak doğan",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "Ziyapaşa Bulvarı No: 19 Seyhan/Adana",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 112
+      },
+      {
+        "value": "27.01.1979",
+        "label": "DATE_OF_BIRTH",
+        "start": 142,
+        "end": 152
+      },
+      {
+        "value": "+90 544 800 97 30",
+        "label": "PHONE",
+        "start": 182,
+        "end": 199
+      },
+      {
+        "value": "burak.dogan83@gmail.com",
+        "label": "EMAIL",
+        "start": 205,
+        "end": 228
+      }
+    ]
+  },
+  {
+    "id": "real_45",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Pınar Yavuz bugun aradi kargo yanlis gitmis yeni adres olarak İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir bilgisini verdi dogum tarihi 14.05.1988 teyit edildi geri donus icin 0534 821 49 29 yada pinar.yavuz97@hastane.gov.tr uzerinden ulasilacak siparis no 71808235599",
+    "entities": [
+      {
+        "value": "Pınar Yavuz",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "İstiklal Mahallesi Gazi Caddesi No: 71 Odunpazarı/Eskişehir",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 135
+      },
+      {
+        "value": "14.05.1988",
+        "label": "DATE_OF_BIRTH",
+        "start": 165,
+        "end": 175
+      },
+      {
+        "value": "0534 821 49 29",
+        "label": "PHONE",
+        "start": 205,
+        "end": 219
+      },
+      {
+        "value": "pinar.yavuz97@hastane.gov.tr",
+        "label": "EMAIL",
+        "start": 225,
+        "end": 253
+      }
+    ]
+  },
+  {
+    "id": "real_46",
+    "category": "Cagri_Merkezi_Gurultulu",
+    "text": "müşteri notu: Barış Çetin bugun aradi kargo yanlis gitmis yeni adres olarak Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir bilgisini verdi dogum tarihi 22.12.1990 teyit edildi geri donus icin 0533 655 76 85 yada baris.cetin39@hotmail.com uzerinden ulasilacak siparis no 36155307337",
+    "entities": [
+      {
+        "value": "Barış Çetin",
+        "label": "PERSON",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "value": "Kıbrıs Şehitleri Caddesi No: 45 Alsancak/İzmir",
+        "label": "LOCATION",
+        "start": 76,
+        "end": 122
+      },
+      {
+        "value": "22.12.1990",
+        "label": "DATE_OF_BIRTH",
+        "start": 152,
+        "end": 162
+      },
+      {
+        "value": "0533 655 76 85",
+        "label": "PHONE",
+        "start": 192,
+        "end": 206
+      },
+      {
+        "value": "baris.cetin39@hotmail.com",
+        "label": "EMAIL",
+        "start": 212,
+        "end": 237
+      }
+    ]
+  },
+  {
+    "id": "real_47",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Oğuzhan Acar'ın (TC: 73611772048) kefili olan Selin Koç'e (TC: 88059472542) yapılan tebligat gereğince, borcun 7 gün içinde TR71 0006 1027 6082 1961 2138 56 hesabına veya 4700223869695349 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Oğuzhan Acar",
+        "label": "PERSON",
+        "start": 11,
+        "end": 23
+      },
+      {
+        "value": "73611772048",
+        "label": "ID",
+        "start": 32,
+        "end": 43
+      },
+      {
+        "value": "Selin Koç",
+        "label": "PERSON",
+        "start": 57,
+        "end": 66
+      },
+      {
+        "value": "88059472542",
+        "label": "ID",
+        "start": 74,
+        "end": 85
+      },
+      {
+        "value": "TR71 0006 1027 6082 1961 2138 56",
+        "label": "IBAN",
+        "start": 135,
+        "end": 167
+      },
+      {
+        "value": "4700223869695349",
+        "label": "CREDIT_CARD",
+        "start": 182,
+        "end": 198
+      }
+    ]
+  },
+  {
+    "id": "real_48",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Elif Arslan'ın (TC: 84967764540) kefili olan Mustafa Şahin'e (TC: 75274916944) yapılan tebligat gereğince, borcun 7 gün içinde TR14 0006 1050 1351 0063 7171 12 hesabına veya 5335165850986809 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Elif Arslan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "84967764540",
+        "label": "ID",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "value": "Mustafa Şahin",
+        "label": "PERSON",
+        "start": 56,
+        "end": 69
+      },
+      {
+        "value": "75274916944",
+        "label": "ID",
+        "start": 77,
+        "end": 88
+      },
+      {
+        "value": "TR14 0006 1050 1351 0063 7171 12",
+        "label": "IBAN",
+        "start": 138,
+        "end": 170
+      },
+      {
+        "value": "5335165850986809",
+        "label": "CREDIT_CARD",
+        "start": 185,
+        "end": 201
+      }
+    ]
+  },
+  {
+    "id": "real_49",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Tolga Erdem'ın (TC: 64405225390) kefili olan Fatma Çelik'e (TC: 42453765792) yapılan tebligat gereğince, borcun 7 gün içinde TR16 0006 1061 0302 2502 1520 51 hesabına veya 4482941834190823 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Tolga Erdem",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "64405225390",
+        "label": "ID",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "value": "Fatma Çelik",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "42453765792",
+        "label": "ID",
+        "start": 75,
+        "end": 86
+      },
+      {
+        "value": "TR16 0006 1061 0302 2502 1520 51",
+        "label": "IBAN",
+        "start": 136,
+        "end": 168
+      },
+      {
+        "value": "4482941834190823",
+        "label": "CREDIT_CARD",
+        "start": 183,
+        "end": 199
+      }
+    ]
+  },
+  {
+    "id": "real_50",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Gamze Aslan'ın (TC: 96404917112) kefili olan Emre Özdemir'e (TC: 24048082996) yapılan tebligat gereğince, borcun 7 gün içinde TR41 0006 1052 1222 3863 7877 60 hesabına veya 5054246854242768 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Gamze Aslan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "96404917112",
+        "label": "ID",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "24048082996",
+        "label": "ID",
+        "start": 76,
+        "end": 87
+      },
+      {
+        "value": "TR41 0006 1052 1222 3863 7877 60",
+        "label": "IBAN",
+        "start": 137,
+        "end": 169
+      },
+      {
+        "value": "5054246854242768",
+        "label": "CREDIT_CARD",
+        "start": 184,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "id": "real_51",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Burak Doğan'ın (TC: 29523911372) kefili olan Onur Karaca'e (TC: 39243040498) yapılan tebligat gereğince, borcun 7 gün içinde TR32 0006 1074 4766 0471 3936 05 hesabına veya 5049657096056436 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Burak Doğan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "29523911372",
+        "label": "ID",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "value": "Onur Karaca",
+        "label": "PERSON",
+        "start": 56,
+        "end": 67
+      },
+      {
+        "value": "39243040498",
+        "label": "ID",
+        "start": 75,
+        "end": 86
+      },
+      {
+        "value": "TR32 0006 1074 4766 0471 3936 05",
+        "label": "IBAN",
+        "start": 136,
+        "end": 168
+      },
+      {
+        "value": "5049657096056436",
+        "label": "CREDIT_CARD",
+        "start": 183,
+        "end": 199
+      }
+    ]
+  },
+  {
+    "id": "real_52",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Elif Arslan'ın (TC: 97249301128) kefili olan Emre Özdemir'e (TC: 36217030394) yapılan tebligat gereğince, borcun 7 gün içinde TR19 0006 1087 7109 9644 4694 03 hesabına veya 5205683266075683 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Elif Arslan",
+        "label": "PERSON",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "value": "97249301128",
+        "label": "ID",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "value": "Emre Özdemir",
+        "label": "PERSON",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "value": "36217030394",
+        "label": "ID",
+        "start": 76,
+        "end": 87
+      },
+      {
+        "value": "TR19 0006 1087 7109 9644 4694 03",
+        "label": "IBAN",
+        "start": 137,
+        "end": 169
+      },
+      {
+        "value": "5205683266075683",
+        "label": "CREDIT_CARD",
+        "start": 184,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "id": "real_53",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: Oğuzhan Acar'ın (TC: 62070862810) kefili olan Gökhan Kurt'e (TC: 75054006636) yapılan tebligat gereğince, borcun 7 gün içinde TR11 0006 1080 7882 0396 2209 87 hesabına veya 5953971100989761 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "Oğuzhan Acar",
+        "label": "PERSON",
+        "start": 11,
+        "end": 23
+      },
+      {
+        "value": "62070862810",
+        "label": "ID",
+        "start": 32,
+        "end": 43
+      },
+      {
+        "value": "Gökhan Kurt",
+        "label": "PERSON",
+        "start": 57,
+        "end": 68
+      },
+      {
+        "value": "75054006636",
+        "label": "ID",
+        "start": 76,
+        "end": 87
+      },
+      {
+        "value": "TR11 0006 1080 7882 0396 2209 87",
+        "label": "IBAN",
+        "start": 137,
+        "end": 169
+      },
+      {
+        "value": "5953971100989761",
+        "label": "CREDIT_CARD",
+        "start": 184,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "id": "real_54",
+    "category": "Hukuk_Sozlesme",
+    "text": "İhtarname: İrem Güneş'ın (TC: 13363117780) kefili olan Ahmet Yılmaz'e (TC: 92714894396) yapılan tebligat gereğince, borcun 7 gün içinde TR37 0006 1020 7016 9298 4427 82 hesabına veya 4624431774664325 nolu sanal POS kart hesabına yatırılması ihtar olunur.",
+    "entities": [
+      {
+        "value": "İrem Güneş",
+        "label": "PERSON",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "value": "13363117780",
+        "label": "ID",
+        "start": 30,
+        "end": 41
+      },
+      {
+        "value": "Ahmet Yılmaz",
+        "label": "PERSON",
+        "start": 55,
+        "end": 67
+      },
+      {
+        "value": "92714894396",
+        "label": "ID",
+        "start": 75,
+        "end": 86
+      },
+      {
+        "value": "TR37 0006 1020 7016 9298 4427 82",
+        "label": "IBAN",
+        "start": 136,
+        "end": 168
+      },
+      {
+        "value": "4624431774664325",
+        "label": "CREDIT_CARD",
+        "start": 183,
+        "end": 199
+      }
+    ]
+  },
+  {
+    "id": "real_55",
+    "category": "Negatif_PII_Yok",
+    "text": "Yönetim Kurulu 15.04.2026 tarihli toplantısında Ankara ve İstanbul bölge müdürlüklerinin 2027 bütçesini onayladı. Evrak No: 42516874929.",
+    "entities": []
+  },
+  {
+    "id": "real_56",
+    "category": "Negatif_PII_Yok",
+    "text": "Türkiye Cumhuriyeti Merkez Bankası faiz kararı 24.09.2026 tarihinde açıklanacaktır. Referans: TR85 0006 1067 7792 1415 3447 96.",
+    "entities": []
+  },
+  {
+    "id": "real_57",
+    "category": "Negatif_PII_Yok",
+    "text": "Bilgisayar Mühendisliği Bölümü güz dönemi final sınavları 10.01.2027 tarihinde başlayacaktır. Ders kodu: BLM-4021, Barkod: 4725 2189 9033 2129.",
+    "entities": []
+  },
+  {
+    "id": "real_58",
+    "category": "Negatif_PII_Yok",
+    "text": "KVKK 6698 sayılı kanun uyarınca anonimleştirme süreçleri Bilgi Güvenliği Birimi tarafından yılda iki kez denetlenmektedir.",
+    "entities": []
+  },
+  {
+    "id": "real_59",
+    "category": "Negatif_PII_Yok",
+    "text": "Lojistik deposuna 450 adet yeni sunucu teslim edildi. İrsaliye numarası 76316670849, fatura tarihi 02.08.2026.",
+    "entities": []
+  },
+  {
+    "id": "real_60",
+    "category": "Negatif_PII_Yok",
+    "text": "Türk Hava Yolları ve Türkiye İş Bankası ortak kampanyası 31.12.2026 tarihine kadar geçerlidir.",
+    "entities": []
+  }
+]
