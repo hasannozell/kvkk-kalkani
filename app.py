@@ -302,7 +302,8 @@ with st.sidebar:
     elif preset == "⚡ Hızlı Kural Modu":
         default_method = "Sadece Kural Tabanlı (Regex)"
 
-    mask_style = st.selectbox("Maskeleme Stili", MASK_STYLES, index=0)
+    default_mask_idx = MASK_STYLES.index("Kısmi Maskeleme (A**** Y*****)")
+    mask_style = st.selectbox("Maskeleme Stili", MASK_STYLES, index=default_mask_idx)
 
     # Teknik ayarlar: normal kullanıcıyı yormamak için kapalı accordion içinde
     with st.expander("⚙️ Gelişmiş Motor & Güvenlik", expanded=(preset == "⚙️ Özel Ayarlar")):
