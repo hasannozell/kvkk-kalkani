@@ -160,19 +160,28 @@ def detect_with_cached_models(
 ):
     gliner_mdl = None
     bert_pipe = None
-    if "Fine-Tuned" in method:
-        gliner_mdl = get_finetuned_gliner_model()
-        if gliner_mdl is None:
-            method = "Hibrit (Regex + GLiNER)"
+    try:
+        if "Fine-Tuned" in method:
+            gliner_mdl = get_finetuned_gliner_model()
+            if gliner_mdl is None:
+                method = "Hibrit (Regex + GLiNER)"
+                gliner_mdl = get_gliner_model()
+        elif "GLiNER" in method:
             gliner_mdl = get_gliner_model()
-    elif "GLiNER" in method:
-        gliner_mdl = get_gliner_model()
 
-    if "BERT" in method:
-        bert_pipe = get_turkish_bert_if_cached()
-        if bert_pipe is None:
-            method = "Hibrit (Regex + GLiNER)"
-            gliner_mdl = get_gliner_model()
+        if "BERT" in method:
+            bert_pipe = get_turkish_bert_if_cached()
+            if bert_pipe is None:
+                method = "Hibrit (Regex + GLiNER)"
+                gliner_mdl = get_gliner_model()
+    except Exception as err:
+        st.warning(
+            f"Yapay zeka modeli yüklenirken hata oluştu (`{type(err).__name__}: {err}`). "
+            "Kesintisiz devam etmek için Kural Tabanlı (Regex) moda geçildi."
+        )
+        method = "Sadece Kural Tabanlı (Regex)"
+        gliner_mdl = None
+        bert_pipe = None
 
     return run_detection(
         text=text,
