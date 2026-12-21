@@ -142,7 +142,7 @@ def get_ocr_reader():
 @st.cache_resource
 def get_turkish_bert_if_cached():
     try:
-        return load_turkish_bert_pipeline(local_files_only=True)
+        return load_turkish_bert_pipeline(local_files_only=True, allow_download=False)
     except Exception:
         return None
 

@@ -250,6 +250,7 @@ def load_gliner_model(
 def load_turkish_bert_pipeline(
     model_name: str = TURKISH_BERT_MODEL_NAME,
     local_files_only: bool = True,
+    allow_download: bool = True,
 ):
     """Türkçe BERT NER modelini HuggingFace pipeline olarak önbellekli yükler."""
     import torch
@@ -262,7 +263,7 @@ def load_turkish_bert_pipeline(
             model_name, local_files_only=local_files_only
         )
     except Exception:
-        if local_files_only:
+        if local_files_only and allow_download:
             tokenizer = AutoTokenizer.from_pretrained(model_name, local_files_only=False)
             model = AutoModelForTokenClassification.from_pretrained(
                 model_name, local_files_only=False
