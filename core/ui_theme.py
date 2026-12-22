@@ -127,8 +127,16 @@ html, body, [class*="css"] {
     max-width: 1320px !important;
 }
 
-#MainMenu, footer {
-    visibility: hidden;
+#MainMenu, footer,
+[data-testid="stToolbar"],
+[data-testid="stToolbarActions"],
+[data-testid="stHeaderActionElements"],
+[data-testid="stAppDeployButton"],
+[data-testid="stDecoration"],
+[data-testid="stStatusWidget"],
+.stAppToolbar {
+    display: none !important;
+    visibility: hidden !important;
 }
 
 /* ================== SABİT (STICKY) ÜST BAR ================== */
